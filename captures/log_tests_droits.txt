@@ -1,0 +1,6 @@
+resp_sud -> v_secure_livraison_sud : 100 lignes, régions distinctes=1
+resp_sud -> semantique.v_secure_livraison_nord : refusé (OK)
+resp_sud -> semantique.v_kpi_livraison : refusé (OK)
+bi_lecteur -> v_kpi_retours : 49141 lignes (OK)
+bi_lecteur -> or.fait_vente : refusé (OK)
+DROITS: OK

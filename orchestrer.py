@@ -60,7 +60,8 @@ def publier(id_execution, date_donnees=None):
             cur.execute(f'DROP SCHEMA IF EXISTS "{s}_old" CASCADE')
             cur.execute(f'ALTER SCHEMA "{s}" RENAME TO "{s}_old"')
             cur.execute(f'ALTER SCHEMA "{s}_build" RENAME TO "{s}"')
-        cur.execute("GRANT USAGE ON SCHEMA semantique TO bi_lecteur, assistant_lecteur")
+        cur.execute("GRANT USAGE ON SCHEMA semantique TO bi_lecteur, assistant_lecteur, "
+                    "resp_sud, resp_nord, resp_centre, resp_fes_meknes, resp_oriental")
         cur.execute(
             "INSERT INTO audit.publication (date_donnees, id_execution, statut, message) "
             "VALUES (%s, %s, 'publiee', 'bascule atomique argent/or/semantique')",
