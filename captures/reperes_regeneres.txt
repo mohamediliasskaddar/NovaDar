@@ -1,0 +1,146 @@
+doublons de lignes ventes : 0
+
+== Taux de retour (unités retournées des ventes de la période ÷ unités vendues), par année de vente
+      unites     ret     dfx            ca    cmd  taux_retour  taux_defaut
+an                                                                         
+2022   72624  3915.0  1095.0  1.111073e+08  47357          5.4          1.5
+2023   83042  4312.0  1280.0  1.307838e+08  54115          5.2          1.5
+2024   92166  4828.0  1384.0  1.498025e+08  59835          5.2          1.5
+2025  102195  6915.0  2908.0  1.714685e+08  66140          6.8          2.8
+2026   15201   822.0   372.0  2.647831e+07   9832          5.4          2.4
+
+== par catégorie (2024, 2025)
+an                    2024  2025
+categorie                       
+Gros électroménager    2.7   3.4
+Informatique           5.4   5.5
+Maison et décoration   7.3   7.7
+Petit électroménager   4.6   8.6
+Téléphonie             5.4   5.5
+
+== Vitalis par produit et par semestre
+                                 u      r     de     t    td
+sku         periode                                         
+PEM-BLD-600 avant 03/2025   2661.0  124.0   36.0   4.7   1.4
+            depuis 03/2025  2637.0  605.0  522.0  22.9  19.8
+PEM-BLD-800 avant 03/2025   4359.0  216.0   79.0   5.0   1.8
+            depuis 03/2025  4303.0  984.0  868.0  22.9  20.2
+PEM-HAC-300 avant 03/2025   2455.0  122.0   28.0   5.0   1.1
+            depuis 03/2025  2437.0  299.0  213.0  12.3   8.7
+PEM 2025 hors Vitalis : 4.9
+2025 hors Vitalis toutes catégories : 5.6
+
+== motifs 2024 vs 2025 (unités)
+an     2024  2025
+motif            
+ABI     434   656
+DEF    1384  2908
+ERR     366   347
+NCD     753   820
+RET    1891  2184
+
+== Livraison à temps (OTD) par année
+an
+2022    92.2
+2023    92.6
+2024    92.3
+2025    90.1
+2026    88.7
+Name: a_temps, dtype: float64
+an          2024  2025
+region                
+Centre      93.1  93.5
+Fès-Meknès  91.3  90.9
+Nord        93.2  93.6
+Oriental    90.2  90.7
+Sud         91.0  79.9
+S2 2025 par transporteur :
+                  n    otd  endom
+transporteur                    
+AtlasExpress  8494  0.907  0.012
+RapidColis    9964  0.947  0.009
+SahelLog      5150  0.709  0.047
+Sud S2 2024 / S2 2025 : 91.1 70.9
+
+avis : 34450 dont doublons texte+commande+sku : 342 vides : 139
+      size  mean
+an              
+2022  6509  3.78
+2023  7641  3.79
+2024  8482  3.78
+2025  9770  3.67
+2026  1706  3.60
+an                    2024  2025
+categorie                       
+Gros électroménager   3.86  3.81
+Informatique          3.70  3.73
+Maison et décoration  3.75  3.65
+Petit électroménager  3.78  3.56
+Téléphonie            3.80  3.74
+Blender 600 2025 : 3.1 2024 : 3.71
+
+== NPS       size  <lambda_0>
+an                    
+2022  6404        42.4
+2023  7561        41.4
+2024  8325        39.9
+2025  9096        36.6
+2026  1500        33.1
+
+== tickets par an an
+2022    3788
+2023    4220
+2024    5050
+2025    6229
+2026     738
+dtype: int64
+mois
+2025-10    521
+2025-11    620
+2025-12    763
+2026-01    549
+2026-02    189
+Freq: M, dtype: int64
+moyenne/jour janv 2026 : 18.3  fev : 6.3
+tickets pour 100 commandes : an
+2022    8.0
+2023    7.8
+2024    8.4
+2025    9.4
+2026    7.5
+dtype: float64
+délai médian (h) : an
+2022    33.4
+2023    33.1
+2024    33.4
+2025    37.2
+2026    43.7
+Name: h, dtype: float64
+CSAT % 4-5 : an
+2022    44.0
+2023    45.4
+2024    45.2
+2025    40.2
+2026    34.1
+Name: cs, dtype: float64
+
+==== repères complémentaires
+Vitalis F07 vendus : 9377 retournés : 1888.0 non retournés : 7489.0 dont blenders : 5351.0
+Vitalis F03 2024-02/2025 taux : 4.9  F07 : 20.1
+Blender 600 retours avant 03/2025 (toutes années) : 311.0
+2024 unités retournées Vitalis 399.0 autres 4429.0 unités 92166
+2025 unités retournées Vitalis 1733.0 autres 5182.0 unités 102195
+an          2024  2025
+region                
+Centre      38.5  37.4
+Fès-Meknès  38.7  34.2
+Magasin     45.1  43.0
+Nord        38.4  37.3
+Oriental    35.3  31.1
+Sud         32.6  21.2
+NPS 2025 commandes avec Vitalis F07 : 17.5 n= 911  autres : 38.7
+NPS 2025 hors Vitalis F07 et hors Sud livré : 41.3
+CA 2025 (MDH) : 171.5 montant remboursé 2025 : {'2022': 4.44, '2023': 5.42, '2024': 6.33, '2025': 8.89, '2026': 1.44}
+clients : 52700 doublons email normalisé : 700
+notes avis > 5 (non convertis) : 475
+livraisons : événements en double : 4371

@@ -1,0 +1,26 @@
+# NovaDar — plateforme locale (Ubuntu + Docker). Lot 0 : seul Postgres est requis.
+# Les services des lots suivants (airflow, superset, api-score, assistant) seront
+# ajoutés sous profils Docker au fur et à mesure, pour garder `docker compose up`
+# léger et toujours testable. Le LLM n'est PAS un service ici : cloud Groq/NVIDIA
+# par API (clés dans .env) + Ollama de l'hôte en repli (cf. docs/02 §2.1).
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: novadar-postgres
+    environment:
+      POSTGRES_DB: "${POSTGRES_DB:-novadar}"
+      POSTGRES_USER: "${POSTGRES_USER:-novadar}"
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:-novadar}"
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-novadar} -d ${POSTGRES_DB:-novadar}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  pgdata:

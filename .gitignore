@@ -1,0 +1,39 @@
+# Documentation de travail (hors dépôt, comme demandé)
+docs/
+
+# Projet de référence du professeur — inspiration uniquement, jamais versionné ni copié tel quel
+inspire/
+
+# --- Artefacts OS ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- Environnements / secrets ---
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- Données brutes et zones de transit (rejouables depuis les sources, jamais commitées) ---
+data/
+*.parquet
+
+# --- Outils générés / builds ---
+**/target/
+**/logs/
+dbt_packages/
+mlruns/
+ml/mlflow.db
+*.egg-info/
+dist/
+build/
+.streamlit/secrets.toml
