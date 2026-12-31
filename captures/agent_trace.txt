@@ -1,0 +1,36 @@
+
+=== [direction_generale] Pourquoi le taux de retour a-t-il augmenté en 2025 ?
+statut: à_valider | interprétation: nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b (llm) | synthèse: extractif (gabarit contrôlé)
+graphique: courbe - 2025-04-01 Petit électroménager : valeur la plus élevée (9.6 %)
+contrôle: {'nombres_verifies': 30, 'nombres_inconnus': [], 'citations': 7, 'citations_inconnues': [], 'droits': 'ok', 'statut': 'ok'}
+### Constat chiffré
+Pour **taux_retour** (%), la valeur la plus élevée observée est **9,6 %** pour 2025-04-01 Petit électroménager.
+La valeur la plus faible est **2,3 %** pour 2025-04-01 Gros électroménager.
+
+### Causes classées par contribution
+- **Gamme Vitalis** : delta 1 334 unités retournées (63.9 % de la hausse), effet taux 1 280,1 et effet volume 53,9.
+- **Autres produits** : delta 753 unités retournées (36.1 % de la hausse), effet taux 282,4 et effet volume 470,6.
+
+### Preuves
+- [V1] Avis/ticket TK519300 (2025-12-31) : « Le produit est tombé en panne très vite. J'ai demandé un retour. »
+- [V2] Avis/ticket AV132638 (2025-12-26) : « Odeur de brûlé dès la deuxième utilisation, le moteur chauffe anormalement. Conseiller aimable mais aucune solution proposée. J'ai demandé un retour. Mon mail : »
+- [V3] Avis/ticket TK519332 (2025-12-25) : « Panne au bout de 11 semaines, très déçu de la qualité. Le remboursement a pris un temps fou. J'ai demandé un retour. »
+- [V4] Avis/ticket TK519108 (2025-12-20) : « Odeur de brûlé dès la deuxième utilisation, le moteur chauffe anormalement. J'ai demandé un retour. »
+- [D1] Document « Audit du fournisseur F07 — septembre 2025 » du 2025-09-24 (confidentiel) : « ## Constat
+L'audit sur site a mis en évidence un défaut de soudure du bobinage des moteurs des blenders et hachoirs Vitalis, sur les lots fabriqués depuis février 2025. Le taux de panne dans les six m »
+- [D2] Document « Compte rendu du comité qualité du 12/02/2025 » du 2025-02-12 (interne) : « ## Gamme Vitalis
+Le comité décide de transférer la fabrication des blenders Vitalis 600 et 800 Pro et du hachoir Vitalis 300 du fournisseur F03 au fournisseur F07, à compter du 01/03/2025. Le coût d'a »
+- [D3] Document « Compte rendu du comité qualité du 18/06/2025 » du 2025-06-18 (inter
+
+=== [resp_logistique] Montre-moi la livraison à temps par transporteur dans le Sud depuis 2025
+statut: à_valider | interprétation: nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b (llm) | synthèse: extractif (gabarit contrôlé)
+graphique: courbe - 2025-02-01 AtlasExpress : valeur la plus élevée (91.9 %)
+contrôle: {'nombres_verifies': 3, 'nombres_inconnus': [], 'citations': 0, 'citations_inconnues': [], 'droits': 'ok', 'statut': 'ok'}
+### Constat chiffré
+Pour **taux_livraison_a_temps** (%), la valeur la plus élevée observée est **91,9 %** pour 2025-02-01 AtlasExpress.
+La valeur la plus faible est **69,0 %** pour 2025-12-01 SahelLog.
+
+### Hypothèses et limites
+Les thèmes sont prédits par le classifieur (F1 macro 0,92) ; les effets des actions sont ceux du catalogue (estimés, non mesurés chez NovaDar). Les verbatims illustrent les causes, ils ne les chiffrent pas.
+
+Traces complètes : captures/agent_trace.json (+ audit.journal_agent en base)

@@ -1,0 +1,5 @@
+statut à_valider
+interpretation ollama/qwen2.5-coder:7b (llm)
+synthese ollama/qwen2.5-coder:7b (29412 ms, replis=[])
+controle {'nombres_verifies': 2, 'nombres_inconnus': [], 'citations': 0, 'citations_inconnues': [], 'droits': 'ok', 'statut': 'ok'}
+Le taux de retour en 2025 est de 6.7664758549831205.

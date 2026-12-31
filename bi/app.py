@@ -43,7 +43,7 @@ if len(pub):
 page = st.sidebar.radio(
     "Tableau de bord",
     ["Stratégique (DG)", "Tactique (Expérience client / Logistique)",
-     "Opérationnel (Service client / Magasins)", "Fiches KPI"],
+     "Opérationnel (Service client / Magasins)", "Assistant BI", "Fiches KPI"],
 )
 
 # ------------------------------------------------------------------ Stratégique
@@ -174,6 +174,54 @@ elif page.startswith("Opérationnel"):
         "from semantique.v_avis_negatifs_recents limit 20")
     st.subheader("Avis négatifs récents à traiter (textes masqués)")
     st.dataframe(recents, use_container_width=True)
+
+# ------------------------------------------------------------------ Assistant BI
+elif page == "Assistant BI":
+    st.header("Assistant BI conversationnel (agent supervisé, lot 7)")
+    st.caption("Le LLM interprète la question (JSON sémantique validé, catalogue fermé) — "
+               "il n'écrit jamais de SQL et ne calcule aucun chiffre. Synthèse contrôlée "
+               "automatiquement puis soumise à validation humaine.")
+    role = st.selectbox("Rôle (droits documentaires et portée régionale)",
+                        ["direction_generale", "resp_achat_qualite", "resp_logistique",
+                         "resp_experience", "resp_magasin", "resp_magasin_sud"])
+    question = st.text_input("Votre question",
+                             placeholder="Pourquoi le taux de retour a-t-il augmenté en 2025 ?")
+    if st.button("Poser la question") and question.strip():
+        with st.spinner("Agent au travail (outils lecture seule journalisés)…"):
+            from assistant.agent import executer
+            st.session_state["execution"] = executer(question, role=role)
+    ex = st.session_state.get("execution")
+    if ex:
+        st.write(f"**Statut** : {ex['statut']} · interprétation : {ex.get('provider_interpretation')} · "
+                 f"synthèse : {ex.get('provider_synthese')} · contrôle : {ex.get('controle')}")
+        graphique = ex.get("graphique") or {}
+        donnees = graphique.get("donnees") or []
+        if donnees and graphique.get("type") != "valeur":
+            df = pd.DataFrame(donnees)
+            cols = [c for c in df.columns if c != "valeur"]
+            if "valeur" in df and cols:
+                if graphique["type"] == "courbe":
+                    fig = px.line(df, x=cols[0], y="valeur",
+                                  color=cols[1] if len(cols) > 1 else None,
+                                  title=graphique.get("titre", ""))
+                else:
+                    fig = px.bar(df, x=cols[0], y="valeur",
+                                 color=cols[1] if len(cols) > 1 else None,
+                                 title=graphique.get("titre", ""))
+                st.plotly_chart(fig, use_container_width=True)
+        st.markdown(ex.get("synthese", ""))
+        with st.expander("Sources citées"):
+            for ref_id, source in (ex.get("sources") or {}).items():
+                st.write(f"[{ref_id}] {source}")
+        with st.expander("Trace de l'agent (étapes journalisées)"):
+            st.dataframe(pd.DataFrame(
+                [{"étape": e["n"], "outil": e["outil"]} for e in ex["etapes"]]),
+                use_container_width=True)
+        if ex["statut"] == "à_valider":
+            if st.button("Valider la note (décision humaine)"):
+                from assistant.agent import valider_humaine
+                valider_humaine(ex["id_execution"], "validée par l'utilisateur de la démo")
+                st.success("Décision humaine enregistrée dans audit.journal_agent.")
 
 # ------------------------------------------------------------------ Fiches KPI
 else:

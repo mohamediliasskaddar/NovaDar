@@ -1,0 +1,2 @@
+resp_magasin docs: [('politique_retours.md', 'public')]
+direction_generale docs: [('cr_comite_qualite_2025-06-18.md', 'interne'), ('audit_fournisseur_F07_2025-09.md', 'confidentiel'), ('cr_comite_qualite_2025-02-12.md', 'interne'), ('cr_comite_qualite_2025-10-15.md', 'interne'), ('audit_fournisseur_F07_2025-09.md', 'confidentiel')]

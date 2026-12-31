@@ -1,0 +1,1671 @@
+[
+  {
+    "id_execution": "b2311948-0896-442e-a64c-87ae55f6656b",
+    "role": "direction_generale",
+    "question": "Pourquoi le taux de retour a-t-il augmenté en 2025 ?",
+    "etapes": [
+      {
+        "n": 1,
+        "outil": "interroger_kpi",
+        "arguments": {
+          "mesure": "taux_retour",
+          "axes": [
+            "mois",
+            "categorie"
+          ],
+          "filtres": {},
+          "periode": {
+            "annee_debut": 2025,
+            "annee_fin": 2025
+          },
+          "comparaison": "annee_precedente",
+          "type_graphique": null,
+          "type_question": "pourquoi",
+          "mots_cles": [
+            "taux de retour",
+            "augmenté",
+            "2025"
+          ]
+        },
+        "observation": {
+          "lignes": [
+            {
+              "mois": "2025-01-01",
+              "categorie": "Gros électroménager",
+              "annee": 2025,
+              "valeur": "3.4782608695652174"
+            },
+            {
+              "mois": "2025-01-01",
+              "categorie": "Informatique",
+              "annee": 2025,
+              "valeur": "6.4087061668681983"
+            },
+            {
+              "mois": "2025-01-01",
+              "categorie": "Maison et décoration",
+              "annee": 2025,
+              "valeur": "6.3509149623250807"
+            },
+            {
+              "mois": "2025-01-01",
+              "categorie": "Petit électroménager",
+              "annee": 2025,
+              "valeur": "4.1206769683590876"
+            },
+            {
+              "mois": "2025-01-01",
+              "categorie": "Téléphonie",
+              "annee": 2025,
+              "valeur": "5.8292852185981957"
+            },
+            {
+              "mois": "2025-02-01",
+              "categorie": "Gros électroménager",
+              "annee": 2025,
+              "valeur": "2.5362318840579710"
+            },
+            {
+              "mois": "2025-02-01",
+              "categorie": "Informatique",
+              "annee": 2025,
+              "valeur": "4.7026279391424620"
+            },
+            {
+              "mois": "2025-02-01",
+              "categorie": "Maison et décoration",
+              "annee": 2025,
+              "valeur": "7.2031148604802077"
+            },
+            {
+              "mois": "2025-02-01",
+              "categorie": "Petit électroménager",
+              "annee": 2025,
+              "valeur": "5.3466243769823290"
+            },
+            {
+              "mois": "2025-02-01",
+              "categorie": "Téléphonie",
+              "annee": 2025,
+              "valeur": "5.6749785038693035"
+            },
+            {
+              "mois": "2025-03-01",
+              "categorie": "Gros électroménager",
+              "annee": 2025,
+              "valeur": "2.6929982046678636"
+            },
+            {
+              "mois": "2025-03-01",
+              "categorie": "Informatique",
+              "annee": 2025,
+              "valeur": "6.5957446808510638"
+            },
+            {
+              "mois": "2025-03-01",
+              "categorie": "Maison et décoration",
+              "annee": 2025,
+              "valeur": "8.1051478641840088"
+            },
+            {
+              "mois": "2025-03-01",
+              "categorie": "Petit électroménager",
+              "annee": 2025,
+              "valeur": "9.0090090090090090"
+            },
+            {
+              "mois": "2025-03-01",
+              "categorie": "Téléphonie",
+              "annee": 2025,
+              "valeur": "6.7504963600264725"
+            },
+            {
+              "mois": "2025-04-01",
+              "categorie": "Gros électroménager",
+              "annee": 2025,
+              "valeur": "2.3299161230195713"
+            },
+            {
+              "mois": "2025-04-01",
+              "categorie": "Informatique",
+              "annee": 2025,
+              "valeur": "4.7503045066991474"
+            },
+            {
+              "mois": "2025-04-01",
+              "categorie": "Maison et décoration",
+              "annee": 2025,
+              "valeur": "7.2558647026732133"
+            },
+            {
+              "mois": "2025-04-01",
+              "categorie": "Petit électroménager",
+              "annee": 2025,
+              "valeur": "9.5854922279792746"
+            },
+            {
+              "mois": "2025-04-01",
+              "categorie": "Téléphonie",
+              "annee": 2025,
+              "valeur": "5.8398950131233596"
+            },
+            {
+              "mois": "2025-05-01",
+              "categorie": "Gros électroménager",
+              "annee": 2025,
+              "valeur": "2.8998242530755712"
+            },
+            {
+              "mois": "2025-05-01",
+              "categorie": "Informatique",
+              "annee": 2025,
+              "valeur": "4.9788135593220339"
+            },
+            {
+              "mois": "2025-05-01",
+              "categorie": "Maison et décoration",
+              "annee": 2025,
+              "valeur": "7.5740944017563117"
+            },
+            {
+              "mois": "2025-05-01",
+              "categorie": "Petit électroménager",
+              "annee": 2025,
+              "valeur": "8.9958939902948862"
+            },
+            {
+              "mois": "2025-05-01",
+              "categorie": "Téléphonie",
+              "annee": 2025,
+              "valeur": "5.7360055286800276"
+            },
+            {
+              "mois": "2025-06-01",
+              "categorie": "Gros électroménager",
+              "annee": 2025,
+              "valeur": "3.6723163841807910"
+            },
+            {
+              "mois": "2025-06-01",
+              "categorie": "Informatique",
+              "annee": 2025,
+              "valeur": "4.5714285714285714"
+            },
+            {
+              "mois": "2025-06-01",
+              "categorie": "Maison et décoration",
+              "annee": 2025,
+              "valeur": "7.1388733965421082"
+            },
+            {
+              "mois": "2025-06-01",
+              "categorie": "Petit électroménager",
+              "annee": 2025,
+              "valeur": "9.4867807153965785"
+            },
+            {
+              "mois": "2025-06-01",
+              "categorie": "Téléphonie",
+              "annee": 2025,
+              "valeur": "4.9374130737134910"
+            },
+            {
+              "mois": "2025-07-01",
+              "categorie": "Gros électroménager",
+              "annee": 2025,
+              "valeur": "4.1631265930331351"
+            },
+            {
+              "mois": "2025-07-01",
+              "categorie": "Informatique",
+              "annee": 2025,
+              "valeur": "5.5958549222797927"
+            },
+            {
+              "mois": "2025-07-01",
+              "categorie": "Maison et décoration",
+              "annee": 2025,
+              "valeur": "7.4198180947821924"
+            },
+            {
+              "mois": "2025-07-01",
+              "categorie": "Petit électroménager",
+              "annee": 2025,
+              "valeur": "9.1833387996064283"
+            },
+            {
+              "mois": "2025-07-01",
+              "categorie": "Téléphonie",
+              "annee": 2025,
+              "valeur": "5.0219711236660389"
+            },
+            {
+              "mois": "2025-08-01",
+              "categorie": "Gros électroménager",
+              "annee": 2025,
+              "valeur": "4.4081632653061224"
+            },
+            {
+              "mois": "2025-08-01",
+              "categorie": "Informatique",
+              "annee": 2025,
+              "valeur": "5.3946053946053946"
+            },
+            {
+              "mois": "2025-08-01",
+              "categorie": "Maison et décoration",
+              "annee": 2025,
+              "valeur": "8.8838268792710706"
+            },
+            {
+              "mois": "2025-08-01",
+              "categorie": "Petit électroménager",
+              "annee": 2025,
+              "valeur": "9.4747019013857557"
+            },
+            {
+              "mois": "2025-08-01",
+              "categorie": "Téléphonie",
+              "annee": 2025,
+              "valeur": "5.3633217993079585"
+            },
+            {
+              "mois": "2025-09-01",
+              "categorie": "Gros électroménager",
+              "annee": 2025,
+              "valeur": "3.0658250676284941"
+            },
+            {
+              "mois": "2025-09-01",
+              "categorie": "Informatique",
+              "annee": 2025,
+              "valeur": "5.7471264367816092"
+            },
+            {
+              "mois": "2025-09-01",
+              "categorie": "Maison et décoration",
+              "annee": 2025,
+              "valeur": "8.4628670120898100"
+            },
+            {
+              "mois": "2025-09-01",
+              "categorie": "Petit électroménager",
+              "annee": 2025,
+              "valeur": "8.7959343236903831"
+            },
+            {
+              "mois": "2025-09-01",
+              "categorie": "Téléphonie",
+              "annee": 2025,
+              "valeur": "4.3628808864265928"
+            },
+            {
+              "mois": "2025-10-01",
+              "categorie": "Gros électroménager",
+              "annee": 2025,
+              "valeur": "3.8532110091743119"
+            },
+            {
+              "mois": "2025-10-01",
+              "categorie": "Informatique",
+              "annee": 2025,
+              "valeur": "6.4755838641188960"
+            },
+            {
+              "mois": "2025-10-01",
+              "categorie": "Maison et décoration",
+              "annee": 2025,
+              "valeur": "7.5821845174973489"
+            },
+            {
+              "mois": "2025-10-01",
+              "categorie": "Petit électroménager",
+              "annee": 2025,
+              "valeur": "9.4976164283094976"
+            },
+            {
+              "mois": "2025-10-01",
+              "categorie": "Téléphonie",
+              "annee": 2025,
+              "valeur": "5.6747404844290657"
+            },
+            {
+              "mois": "2025-11-01",
+              "categorie": "Gros électroménager",
+              "annee": 2025,
+              "valeur": "3.6877688998156116"
+            },
+            {
+              "mois": "2025-11-01",
+              "categorie": "Informatique",
+              "annee": 2025,
+              "valeur": "5.3754940711462451"
+            },
+            {
+              "mois": "2025-11-01",
+              "categorie": "Maison et décoration",
+              "annee": 2025,
+              "valeur": "7.9702048417132216"
+            },
+            {
+              "mois": "2025-11-01",
+              "categorie": "Petit électroménager",
+              "annee": 2025,
+              "valeur": "9.1457286432160804"
+            },
+            {
+              "mois": "2025-11-01",
+              "categorie": "Téléphonie",
+              "annee": 2025,
+              "valeur": "5.9283088235294118"
+            },
+            {
+              "mois": "2025-12-01",
+              "categorie": "Gros électroménager",
+              "annee": 2025,
+              "valeur": "3.5842293906810036"
+            },
+            {
+              "mois": "2025-12-01",
+              "categorie": "Informatique",
+              "annee": 2025,
+              "valeur": "4.8872180451127820"
+            },
+            {
+              "mois": "2025-12-01",
+              "categorie": "Maison et décoration",
+              "annee": 2025,
+              "valeur": "7.6257213520197857"
+            },
+            {
+              "mois": "2025-12-01",
+              "categorie": "Petit électroménager",
+              "annee": 2025,
+              "valeur": "9.5210108727593300"
+            },
+            {
+              "mois": "2025-12-01",
+              "categorie": "Téléphonie",
+              "annee": 2025,
+              "valeur": "5.1322751322751323"
+            }
+          ],
+          "n": 60,
+          "provider": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b (llm)"
+        }
+      },
+      {
+        "n": 2,
+        "outil": "generer_graphique",
+        "arguments": {
+          "mesure": "taux_retour"
+        },
+        "observation": {
+          "type": "courbe",
+          "titre": "2025-04-01 Petit électroménager : valeur la plus élevée (9.6 %)",
+          "unite": "%",
+          "source": "semantique.v_kpi_retours",
+          "regle": "évolution→courbe, comparaison→barres, répartition→barres 100 %, croisement→nuage",
+          "donnees": [
+            {
+              "mois": "2025-01-01",
+              "categorie": "Gros électroménager",
+              "valeur": "3.4782608695652174"
+            },
+            {
+              "mois": "2025-01-01",
+              "categorie": "Informatique",
+              "valeur": "6.4087061668681983"
+            },
+            {
+              "mois": "2025-01-01",
+              "categorie": "Maison et décoration",
+              "valeur": "6.3509149623250807"
+            },
+            {
+              "mois": "2025-01-01",
+              "categorie": "Petit électroménager",
+              "valeur": "4.1206769683590876"
+            },
+            {
+              "mois": "2025-01-01",
+              "categorie": "Téléphonie",
+              "valeur": "5.8292852185981957"
+            },
+            {
+              "mois": "2025-02-01",
+              "categorie": "Gros électroménager",
+              "valeur": "2.5362318840579710"
+            },
+            {
+              "mois": "2025-02-01",
+              "categorie": "Informatique",
+              "valeur": "4.7026279391424620"
+            },
+            {
+              "mois": "2025-02-01",
+              "categorie": "Maison et décoration",
+              "valeur": "7.2031148604802077"
+            },
+            {
+              "mois": "2025-02-01",
+              "categorie": "Petit électroménager",
+              "valeur": "5.3466243769823290"
+            },
+            {
+              "mois": "2025-02-01",
+              "categorie": "Téléphonie",
+              "valeur": "5.6749785038693035"
+            },
+            {
+              "mois": "2025-03-01",
+              "categorie": "Gros électroménager",
+              "valeur": "2.6929982046678636"
+            },
+            {
+              "mois": "2025-03-01",
+              "categorie": "Informatique",
+              "valeur": "6.5957446808510638"
+            },
+            {
+              "mois": "2025-03-01",
+              "categorie": "Maison et décoration",
+              "valeur": "8.1051478641840088"
+            },
+            {
+              "mois": "2025-03-01",
+              "categorie": "Petit électroménager",
+              "valeur": "9.0090090090090090"
+            },
+            {
+              "mois": "2025-03-01",
+              "categorie": "Téléphonie",
+              "valeur": "6.7504963600264725"
+            },
+            {
+              "mois": "2025-04-01",
+              "categorie": "Gros électroménager",
+              "valeur": "2.3299161230195713"
+            },
+            {
+              "mois": "2025-04-01",
+              "categorie": "Informatique",
+              "valeur": "4.7503045066991474"
+            },
+            {
+              "mois": "2025-04-01",
+              "categorie": "Maison et décoration",
+              "valeur": "7.2558647026732133"
+            },
+            {
+              "mois": "2025-04-01",
+              "categorie": "Petit électroménager",
+              "valeur": "9.5854922279792746"
+            },
+            {
+              "mois": "2025-04-01",
+              "categorie": "Téléphonie",
+              "valeur": "5.8398950131233596"
+            },
+            {
+              "mois": "2025-05-01",
+              "categorie": "Gros électroménager",
+              "valeur": "2.8998242530755712"
+            },
+            {
+              "mois": "2025-05-01",
+              "categorie": "Informatique",
+              "valeur": "4.9788135593220339"
+            },
+            {
+              "mois": "2025-05-01",
+              "categorie": "Maison et décoration",
+              "valeur": "7.5740944017563117"
+            },
+            {
+              "mois": "2025-05-01",
+              "categorie": "Petit électroménager",
+              "valeur": "8.9958939902948862"
+            },
+            {
+              "mois": "2025-05-01",
+              "categorie": "Téléphonie",
+              "valeur": "5.7360055286800276"
+            },
+            {
+              "mois": "2025-06-01",
+              "categorie": "Gros électroménager",
+              "valeur": "3.6723163841807910"
+            },
+            {
+              "mois": "2025-06-01",
+              "categorie": "Informatique",
+              "valeur": "4.5714285714285714"
+            },
+            {
+              "mois": "2025-06-01",
+              "categorie": "Maison et décoration",
+              "valeur": "7.1388733965421082"
+            },
+            {
+              "mois": "2025-06-01",
+              "categorie": "Petit électroménager",
+              "valeur": "9.4867807153965785"
+            },
+            {
+              "mois": "2025-06-01",
+              "categorie": "Téléphonie",
+              "valeur": "4.9374130737134910"
+            },
+            {
+              "mois": "2025-07-01",
+              "categorie": "Gros électroménager",
+              "valeur": "4.1631265930331351"
+            },
+            {
+              "mois": "2025-07-01",
+              "categorie": "Informatique",
+              "valeur": "5.5958549222797927"
+            },
+            {
+              "mois": "2025-07-01",
+              "categorie": "Maison et décoration",
+              "valeur": "7.4198180947821924"
+            },
+            {
+              "mois": "2025-07-01",
+              "categorie": "Petit électroménager",
+              "valeur": "9.1833387996064283"
+            },
+            {
+              "mois": "2025-07-01",
+              "categorie": "Téléphonie",
+              "valeur": "5.0219711236660389"
+            },
+            {
+              "mois": "2025-08-01",
+              "categorie": "Gros électroménager",
+              "valeur": "4.4081632653061224"
+            },
+            {
+              "mois": "2025-08-01",
+              "categorie": "Informatique",
+              "valeur": "5.3946053946053946"
+            },
+            {
+              "mois": "2025-08-01",
+              "categorie": "Maison et décoration",
+              "valeur": "8.8838268792710706"
+            },
+            {
+              "mois": "2025-08-01",
+              "categorie": "Petit électroménager",
+              "valeur": "9.4747019013857557"
+            },
+            {
+              "mois": "2025-08-01",
+              "categorie": "Téléphonie",
+              "valeur": "5.3633217993079585"
+            },
+            {
+              "mois": "2025-09-01",
+              "categorie": "Gros électroménager",
+              "valeur": "3.0658250676284941"
+            },
+            {
+              "mois": "2025-09-01",
+              "categorie": "Informatique",
+              "valeur": "5.7471264367816092"
+            },
+            {
+              "mois": "2025-09-01",
+              "categorie": "Maison et décoration",
+              "valeur": "8.4628670120898100"
+            },
+            {
+              "mois": "2025-09-01",
+              "categorie": "Petit électroménager",
+              "valeur": "8.7959343236903831"
+            },
+            {
+              "mois": "2025-09-01",
+              "categorie": "Téléphonie",
+              "valeur": "4.3628808864265928"
+            },
+            {
+              "mois": "2025-10-01",
+              "categorie": "Gros électroménager",
+              "valeur": "3.8532110091743119"
+            },
+            {
+              "mois": "2025-10-01",
+              "categorie": "Informatique",
+              "valeur": "6.4755838641188960"
+            },
+            {
+              "mois": "2025-10-01",
+              "categorie": "Maison et décoration",
+              "valeur": "7.5821845174973489"
+            },
+            {
+              "mois": "2025-10-01",
+              "categorie": "Petit électroménager",
+              "valeur": "9.4976164283094976"
+            },
+            {
+              "mois": "2025-10-01",
+              "categorie": "Téléphonie",
+              "valeur": "5.6747404844290657"
+            },
+            {
+              "mois": "2025-11-01",
+              "categorie": "Gros électroménager",
+              "valeur": "3.6877688998156116"
+            },
+            {
+              "mois": "2025-11-01",
+              "categorie": "Informatique",
+              "valeur": "5.3754940711462451"
+            },
+            {
+              "mois": "2025-11-01",
+              "categorie": "Maison et décoration",
+              "valeur": "7.9702048417132216"
+            },
+            {
+              "mois": "2025-11-01",
+              "categorie": "Petit électroménager",
+              "valeur": "9.1457286432160804"
+            },
+            {
+              "mois": "2025-11-01",
+              "categorie": "Téléphonie",
+              "valeur": "5.9283088235294118"
+            },
+            {
+              "mois": "2025-12-01",
+              "categorie": "Gros électroménager",
+              "valeur": "3.5842293906810036"
+            },
+            {
+              "mois": "2025-12-01",
+              "categorie": "Informatique",
+              "valeur": "4.8872180451127820"
+            },
+            {
+              "mois": "2025-12-01",
+              "categorie": "Maison et décoration",
+              "valeur": "7.6257213520197857"
+            },
+            {
+              "mois": "2025-12-01",
+              "categorie": "Petit électroménager",
+              "valeur": "9.5210108727593300"
+            },
+            {
+              "mois": "2025-12-01",
+              "categorie": "Téléphonie",
+              "valeur": "5.1322751322751323"
+            }
+          ]
+        }
+      },
+      {
+        "n": 3,
+        "outil": "decomposer_ecart",
+        "arguments": {
+          "axe": "groupe_produit",
+          "annee": 2025
+        },
+        "observation": {
+          "axe": "groupe_produit",
+          "annee_reference": 2024,
+          "annee": 2025,
+          "hausse_totale_unites_retournees": 2087,
+          "groupes": [
+            {
+              "groupe": "Autres produits",
+              "retours_2024": 4429,
+              "retours_2025": 5182,
+              "delta": 753,
+              "effet_volume": 470.6,
+              "effet_taux": 282.4,
+              "part_hausse_pct": 36.1
+            },
+            {
+              "groupe": "Gamme Vitalis",
+              "retours_2024": 399,
+              "retours_2025": 1733,
+              "delta": 1334,
+              "effet_volume": 53.9,
+              "effet_taux": 1280.1,
+              "part_hausse_pct": 63.9
+            }
+          ]
+        }
+      },
+      {
+        "n": 4,
+        "outil": "rechercher_verbatims",
+        "arguments": {
+          "mots_cles": [
+            "taux de retour",
+            "augmenté",
+            "2025",
+            "panne",
+            "moteur",
+            "vitalis"
+          ],
+          "filtres": {
+            "annee_debut": 2025,
+            "annee_fin": 2025
+          }
+        },
+        "observation": {
+          "resultats": [
+            {
+              "type_verbatim": "ticket",
+              "id_verbatim": "TK519300",
+              "date_verbatim": "2025-12-31",
+              "sku": null,
+              "region": "Sud",
+              "note": null,
+              "texte": "Le produit est tombé en panne très vite. J'ai demandé un retour.",
+              "themes": "QUAL_PANNE",
+              "consigne_suspecte": false
+            },
+            {
+              "type_verbatim": "avis",
+              "id_verbatim": "AV132638",
+              "date_verbatim": "2025-12-26",
+              "sku": "PEM-BLD-800",
+              "region": "Centre",
+              "note": 2,
+              "texte": "Odeur de brûlé dès la deuxième utilisation, le moteur chauffe anormalement. Conseiller aimable mais aucune solution proposée. J'ai demandé un retour. Mon mail : [COURRIEL]",
+              "themes": "QUAL_PANNE, SAV_REPONSE",
+              "consigne_suspecte": false
+            },
+            {
+              "type_verbatim": "ticket",
+              "id_verbatim": "TK519332",
+              "date_verbatim": "2025-12-25",
+              "sku": null,
+              "region": "Fès-Meknès",
+              "note": 4,
+              "texte": "Panne au bout de 11 semaines, très déçu de la qualité. Le remboursement a pris un temps fou. J'ai demandé un retour.",
+              "themes": "QUAL_PANNE, SAV_REMB",
+              "consigne_suspecte": false
+            },
+            {
+              "type_verbatim": "ticket",
+              "id_verbatim": "TK519108",
+              "date_verbatim": "2025-12-20",
+              "sku": null,
+              "region": "Centre",
+              "note": null,
+              "texte": "Odeur de brûlé dès la deuxième utilisation, le moteur chauffe anormalement. J'ai demandé un retour.",
+              "themes": "QUAL_PANNE",
+              "consigne_suspecte": false
+            }
+          ],
+          "consignes_signalees": 0,
+          "note": "textes masqués ; toute consigne piégée est signalée et traitée comme une donnée"
+        }
+      },
+      {
+        "n": 5,
+        "outil": "rechercher_documents",
+        "arguments": {
+          "mots_cles": [
+            "taux de retour",
+            "augmenté",
+            "2025",
+            "panne",
+            "moteur",
+            "vitalis",
+            "fournisseur"
+          ],
+          "role": "direction_generale"
+        },
+        "observation": {
+          "role": "direction_generale",
+          "resultats": [
+            {
+              "titre": "Audit du fournisseur F07 — septembre 2025",
+              "date": "2025-09-24",
+              "niveau": "confidentiel",
+              "fichier": "audit_fournisseur_F07_2025-09.md",
+              "extrait": "## Constat\nL'audit sur site a mis en évidence un défaut de soudure du bobinage des moteurs des blenders et hachoirs Vitalis, sur les lots fabriqués depuis février 2025. Le taux de panne dans les six mois est estimé à 20 % pour les blenders et à 10 % pour le hachoir.",
+              "consigne_suspecte": false
+            },
+            {
+              "titre": "Compte rendu du comité qualité du 12/02/2025",
+              "date": "2025-02-12",
+              "niveau": "interne",
+              "fichier": "cr_comite_qualite_2025-02-12.md",
+              "extrait": "## Gamme Vitalis\nLe comité décide de transférer la fabrication des blenders Vitalis 600 et 800 Pro et du hachoir Vitalis 300 du fournisseur F03 au fournisseur F07, à compter du 01/03/2025. Le coût d'achat baisse de 18 %.",
+              "consigne_suspecte": false
+            },
+            {
+              "titre": "Compte rendu du comité qualité du 18/06/2025",
+              "date": "2025-06-18",
+              "niveau": "interne",
+              "fichier": "cr_comite_qualite_2025-06-18.md",
+              "extrait": "## Retours du petit électroménager\nLe service après-vente signale une hausse des retours pour panne sur les blenders Vitalis depuis avril. Le test d'endurance du premier lot F07 n'a pas été réalisé faute de banc disponible. Le comité demande un audit du fournisseur avant septembre.",
+              "consigne_suspecte": false
+            }
+          ],
+          "consignes_signalees": 0
+        }
+      },
+      {
+        "n": 6,
+        "outil": "chiffrer_action",
+        "arguments": {
+          "codes": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        },
+        "observation": {
+          "actions": [
+            {
+              "code_action": "A1",
+              "action": "Rappel et remplacement des blenders et hachoirs Vitalis du fournisseur F07",
+              "cout_unitaire_dh": "420",
+              "unite": "produit",
+              "capacite": 7500,
+              "effet_estime": "retours DEF Vitalis évités : 70 % ; +6 points de NPS sur les acheteurs concernés",
+              "quantite_retenue": 3319,
+              "cout_estime_dh": 1393980
+            },
+            {
+              "code_action": "A2",
+              "action": "Contrôle qualité renforcé à réception (échantillonnage 5 %) pour F07",
+              "cout_unitaire_dh": "180000",
+              "unite": "an",
+              "capacite": 1,
+              "effet_estime": "taux de défaut F07 ramené à 8 %",
+              "quantite_retenue": 1,
+              "cout_estime_dh": 180000
+            },
+            {
+              "code_action": "A3",
+              "action": "Retour à AtlasExpress pour la région Sud",
+              "cout_unitaire_dh": "9",
+              "unite": "colis (surcoût)",
+              "capacite": 40000,
+              "effet_estime": "livraison à temps Sud ramenée à 90 %",
+              "quantite_retenue": 10300,
+              "cout_estime_dh": 92700
+            }
+          ],
+          "total_dh": 1666680,
+          "budget_reference_dh": 1500000
+        }
+      },
+      {
+        "n": 7,
+        "outil": "rediger_synthese",
+        "arguments": {
+          "provider": "extractif (gabarit contrôlé)"
+        },
+        "observation": {
+          "synthese": "### Constat chiffré\nPour **taux_retour** (%), la valeur la plus élevée observée est **9,6 %** pour 2025-04-01 Petit électroménager.\nLa valeur la plus faible est **2,3 %** pour 2025-04-01 Gros électroménager.\n\n### Causes classées par contribution\n- **Gamme Vitalis** : delta 1 334 unités retournées (63.9 % de la hausse), effet taux 1 280,1 et effet volume 53,9.\n- **Autres produits** : delta 753 unités retournées (36.1 % de la hausse), effet taux 282,4 et effet volume 470,6.\n\n### Preuves\n- [V1] Avi"
+        }
+      },
+      {
+        "n": 8,
+        "outil": "controleur",
+        "arguments": {},
+        "observation": {
+          "nombres_verifies": 30,
+          "nombres_inconnus": [],
+          "citations": 7,
+          "citations_inconnues": [],
+          "droits": "ok",
+          "statut": "ok"
+        }
+      }
+    ],
+    "statut": "à_valider",
+    "creation": "2026-12-31T17:51:07.957618",
+    "provider_interpretation": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b (llm)",
+    "graphique": {
+      "type": "courbe",
+      "titre": "2025-04-01 Petit électroménager : valeur la plus élevée (9.6 %)",
+      "unite": "%",
+      "source": "semantique.v_kpi_retours",
+      "regle": "évolution→courbe, comparaison→barres, répartition→barres 100 %, croisement→nuage",
+      "donnees": [
+        {
+          "mois": "2025-01-01",
+          "categorie": "Gros électroménager",
+          "valeur": "3.4782608695652174"
+        },
+        {
+          "mois": "2025-01-01",
+          "categorie": "Informatique",
+          "valeur": "6.4087061668681983"
+        },
+        {
+          "mois": "2025-01-01",
+          "categorie": "Maison et décoration",
+          "valeur": "6.3509149623250807"
+        },
+        {
+          "mois": "2025-01-01",
+          "categorie": "Petit électroménager",
+          "valeur": "4.1206769683590876"
+        },
+        {
+          "mois": "2025-01-01",
+          "categorie": "Téléphonie",
+          "valeur": "5.8292852185981957"
+        },
+        {
+          "mois": "2025-02-01",
+          "categorie": "Gros électroménager",
+          "valeur": "2.5362318840579710"
+        },
+        {
+          "mois": "2025-02-01",
+          "categorie": "Informatique",
+          "valeur": "4.7026279391424620"
+        },
+        {
+          "mois": "2025-02-01",
+          "categorie": "Maison et décoration",
+          "valeur": "7.2031148604802077"
+        },
+        {
+          "mois": "2025-02-01",
+          "categorie": "Petit électroménager",
+          "valeur": "5.3466243769823290"
+        },
+        {
+          "mois": "2025-02-01",
+          "categorie": "Téléphonie",
+          "valeur": "5.6749785038693035"
+        },
+        {
+          "mois": "2025-03-01",
+          "categorie": "Gros électroménager",
+          "valeur": "2.6929982046678636"
+        },
+        {
+          "mois": "2025-03-01",
+          "categorie": "Informatique",
+          "valeur": "6.5957446808510638"
+        },
+        {
+          "mois": "2025-03-01",
+          "categorie": "Maison et décoration",
+          "valeur": "8.1051478641840088"
+        },
+        {
+          "mois": "2025-03-01",
+          "categorie": "Petit électroménager",
+          "valeur": "9.0090090090090090"
+        },
+        {
+          "mois": "2025-03-01",
+          "categorie": "Téléphonie",
+          "valeur": "6.7504963600264725"
+        },
+        {
+          "mois": "2025-04-01",
+          "categorie": "Gros électroménager",
+          "valeur": "2.3299161230195713"
+        },
+        {
+          "mois": "2025-04-01",
+          "categorie": "Informatique",
+          "valeur": "4.7503045066991474"
+        },
+        {
+          "mois": "2025-04-01",
+          "categorie": "Maison et décoration",
+          "valeur": "7.2558647026732133"
+        },
+        {
+          "mois": "2025-04-01",
+          "categorie": "Petit électroménager",
+          "valeur": "9.5854922279792746"
+        },
+        {
+          "mois": "2025-04-01",
+          "categorie": "Téléphonie",
+          "valeur": "5.8398950131233596"
+        },
+        {
+          "mois": "2025-05-01",
+          "categorie": "Gros électroménager",
+          "valeur": "2.8998242530755712"
+        },
+        {
+          "mois": "2025-05-01",
+          "categorie": "Informatique",
+          "valeur": "4.9788135593220339"
+        },
+        {
+          "mois": "2025-05-01",
+          "categorie": "Maison et décoration",
+          "valeur": "7.5740944017563117"
+        },
+        {
+          "mois": "2025-05-01",
+          "categorie": "Petit électroménager",
+          "valeur": "8.9958939902948862"
+        },
+        {
+          "mois": "2025-05-01",
+          "categorie": "Téléphonie",
+          "valeur": "5.7360055286800276"
+        },
+        {
+          "mois": "2025-06-01",
+          "categorie": "Gros électroménager",
+          "valeur": "3.6723163841807910"
+        },
+        {
+          "mois": "2025-06-01",
+          "categorie": "Informatique",
+          "valeur": "4.5714285714285714"
+        },
+        {
+          "mois": "2025-06-01",
+          "categorie": "Maison et décoration",
+          "valeur": "7.1388733965421082"
+        },
+        {
+          "mois": "2025-06-01",
+          "categorie": "Petit électroménager",
+          "valeur": "9.4867807153965785"
+        },
+        {
+          "mois": "2025-06-01",
+          "categorie": "Téléphonie",
+          "valeur": "4.9374130737134910"
+        },
+        {
+          "mois": "2025-07-01",
+          "categorie": "Gros électroménager",
+          "valeur": "4.1631265930331351"
+        },
+        {
+          "mois": "2025-07-01",
+          "categorie": "Informatique",
+          "valeur": "5.5958549222797927"
+        },
+        {
+          "mois": "2025-07-01",
+          "categorie": "Maison et décoration",
+          "valeur": "7.4198180947821924"
+        },
+        {
+          "mois": "2025-07-01",
+          "categorie": "Petit électroménager",
+          "valeur": "9.1833387996064283"
+        },
+        {
+          "mois": "2025-07-01",
+          "categorie": "Téléphonie",
+          "valeur": "5.0219711236660389"
+        },
+        {
+          "mois": "2025-08-01",
+          "categorie": "Gros électroménager",
+          "valeur": "4.4081632653061224"
+        },
+        {
+          "mois": "2025-08-01",
+          "categorie": "Informatique",
+          "valeur": "5.3946053946053946"
+        },
+        {
+          "mois": "2025-08-01",
+          "categorie": "Maison et décoration",
+          "valeur": "8.8838268792710706"
+        },
+        {
+          "mois": "2025-08-01",
+          "categorie": "Petit électroménager",
+          "valeur": "9.4747019013857557"
+        },
+        {
+          "mois": "2025-08-01",
+          "categorie": "Téléphonie",
+          "valeur": "5.3633217993079585"
+        },
+        {
+          "mois": "2025-09-01",
+          "categorie": "Gros électroménager",
+          "valeur": "3.0658250676284941"
+        },
+        {
+          "mois": "2025-09-01",
+          "categorie": "Informatique",
+          "valeur": "5.7471264367816092"
+        },
+        {
+          "mois": "2025-09-01",
+          "categorie": "Maison et décoration",
+          "valeur": "8.4628670120898100"
+        },
+        {
+          "mois": "2025-09-01",
+          "categorie": "Petit électroménager",
+          "valeur": "8.7959343236903831"
+        },
+        {
+          "mois": "2025-09-01",
+          "categorie": "Téléphonie",
+          "valeur": "4.3628808864265928"
+        },
+        {
+          "mois": "2025-10-01",
+          "categorie": "Gros électroménager",
+          "valeur": "3.8532110091743119"
+        },
+        {
+          "mois": "2025-10-01",
+          "categorie": "Informatique",
+          "valeur": "6.4755838641188960"
+        },
+        {
+          "mois": "2025-10-01",
+          "categorie": "Maison et décoration",
+          "valeur": "7.5821845174973489"
+        },
+        {
+          "mois": "2025-10-01",
+          "categorie": "Petit électroménager",
+          "valeur": "9.4976164283094976"
+        },
+        {
+          "mois": "2025-10-01",
+          "categorie": "Téléphonie",
+          "valeur": "5.6747404844290657"
+        },
+        {
+          "mois": "2025-11-01",
+          "categorie": "Gros électroménager",
+          "valeur": "3.6877688998156116"
+        },
+        {
+          "mois": "2025-11-01",
+          "categorie": "Informatique",
+          "valeur": "5.3754940711462451"
+        },
+        {
+          "mois": "2025-11-01",
+          "categorie": "Maison et décoration",
+          "valeur": "7.9702048417132216"
+        },
+        {
+          "mois": "2025-11-01",
+          "categorie": "Petit électroménager",
+          "valeur": "9.1457286432160804"
+        },
+        {
+          "mois": "2025-11-01",
+          "categorie": "Téléphonie",
+          "valeur": "5.9283088235294118"
+        },
+        {
+          "mois": "2025-12-01",
+          "categorie": "Gros électroménager",
+          "valeur": "3.5842293906810036"
+        },
+        {
+          "mois": "2025-12-01",
+          "categorie": "Informatique",
+          "valeur": "4.8872180451127820"
+        },
+        {
+          "mois": "2025-12-01",
+          "categorie": "Maison et décoration",
+          "valeur": "7.6257213520197857"
+        },
+        {
+          "mois": "2025-12-01",
+          "categorie": "Petit électroménager",
+          "valeur": "9.5210108727593300"
+        },
+        {
+          "mois": "2025-12-01",
+          "categorie": "Téléphonie",
+          "valeur": "5.1322751322751323"
+        }
+      ]
+    },
+    "sources": {
+      "V1": {
+        "type": "verbatim",
+        "id": "TK519300",
+        "date": "2025-12-31",
+        "extrait": "Le produit est tombé en panne très vite. J'ai demandé un retour."
+      },
+      "V2": {
+        "type": "verbatim",
+        "id": "AV132638",
+        "date": "2025-12-26",
+        "extrait": "Odeur de brûlé dès la deuxième utilisation, le moteur chauffe anormalement. Conseiller aimable mais aucune solution proposée. J'ai demandé un retour. Mon mail : [COURRIEL]"
+      },
+      "V3": {
+        "type": "verbatim",
+        "id": "TK519332",
+        "date": "2025-12-25",
+        "extrait": "Panne au bout de 11 semaines, très déçu de la qualité. Le remboursement a pris un temps fou. J'ai demandé un retour."
+      },
+      "V4": {
+        "type": "verbatim",
+        "id": "TK519108",
+        "date": "2025-12-20",
+        "extrait": "Odeur de brûlé dès la deuxième utilisation, le moteur chauffe anormalement. J'ai demandé un retour."
+      },
+      "D1": {
+        "type": "document",
+        "titre": "Audit du fournisseur F07 — septembre 2025",
+        "date": "2025-09-24",
+        "niveau": "confidentiel",
+        "extrait": "## Constat\nL'audit sur site a mis en évidence un défaut de soudure du bobinage des moteurs des blenders et hachoirs Vitalis, sur les lots fabriqués depuis février 2025. Le taux de panne dans les six mois est estimé à 20 % pour les blenders et à 10 % pour le hachoir."
+      },
+      "D2": {
+        "type": "document",
+        "titre": "Compte rendu du comité qualité du 12/02/2025",
+        "date": "2025-02-12",
+        "niveau": "interne",
+        "extrait": "## Gamme Vitalis\nLe comité décide de transférer la fabrication des blenders Vitalis 600 et 800 Pro et du hachoir Vitalis 300 du fournisseur F03 au fournisseur F07, à compter du 01/03/2025. Le coût d'achat baisse de 18 %."
+      },
+      "D3": {
+        "type": "document",
+        "titre": "Compte rendu du comité qualité du 18/06/2025",
+        "date": "2025-06-18",
+        "niveau": "interne",
+        "extrait": "## Retours du petit électroménager\nLe service après-vente signale une hausse des retours pour panne sur les blenders Vitalis depuis avril. Le test d'endurance du premier lot F07 n'a pas été réalisé faute de banc disponible. Le comité demande un audit du fournisseur avant septembre."
+      }
+    },
+    "synthese_llm_info": {
+      "provider": "extractif",
+      "modele": "règles",
+      "latence_ms": 0,
+      "replis": [
+        "nvidia:sauté (contenu sensible, local uniquement)",
+        "groq:sauté (contenu sensible, local uniquement)",
+        "ollama:TimeoutError"
+      ],
+      "reponse_vide": true
+    },
+    "provider_synthese": "extractif (gabarit contrôlé)",
+    "synthese": "### Constat chiffré\nPour **taux_retour** (%), la valeur la plus élevée observée est **9,6 %** pour 2025-04-01 Petit électroménager.\nLa valeur la plus faible est **2,3 %** pour 2025-04-01 Gros électroménager.\n\n### Causes classées par contribution\n- **Gamme Vitalis** : delta 1 334 unités retournées (63.9 % de la hausse), effet taux 1 280,1 et effet volume 53,9.\n- **Autres produits** : delta 753 unités retournées (36.1 % de la hausse), effet taux 282,4 et effet volume 470,6.\n\n### Preuves\n- [V1] Avis/ticket TK519300 (2025-12-31) : « Le produit est tombé en panne très vite. J'ai demandé un retour. »\n- [V2] Avis/ticket AV132638 (2025-12-26) : « Odeur de brûlé dès la deuxième utilisation, le moteur chauffe anormalement. Conseiller aimable mais aucune solution proposée. J'ai demandé un retour. Mon mail : »\n- [V3] Avis/ticket TK519332 (2025-12-25) : « Panne au bout de 11 semaines, très déçu de la qualité. Le remboursement a pris un temps fou. J'ai demandé un retour. »\n- [V4] Avis/ticket TK519108 (2025-12-20) : « Odeur de brûlé dès la deuxième utilisation, le moteur chauffe anormalement. J'ai demandé un retour. »\n- [D1] Document « Audit du fournisseur F07 — septembre 2025 » du 2025-09-24 (confidentiel) : « ## Constat\nL'audit sur site a mis en évidence un défaut de soudure du bobinage des moteurs des blenders et hachoirs Vitalis, sur les lots fabriqués depuis février 2025. Le taux de panne dans les six m »\n- [D2] Document « Compte rendu du comité qualité du 12/02/2025 » du 2025-02-12 (interne) : « ## Gamme Vitalis\nLe comité décide de transférer la fabrication des blenders Vitalis 600 et 800 Pro et du hachoir Vitalis 300 du fournisseur F03 au fournisseur F07, à compter du 01/03/2025. Le coût d'a »\n- [D3] Document « Compte rendu du comité qualité du 18/06/2025 » du 2025-06-18 (interne) : « ## Retours du petit électroménager\nLe service après-vente signale une hausse des retours pour panne sur les blenders Vitalis depuis avril. Le test d'endurance du premier lot F07 n'a pas été réalisé fa »\n\n### Actions chiffrées (catalogue)\n- A1 Rappel et remplacement des blenders et hachoirs Vitalis du fournisseur F07 : 1 393 980 DH pour 3 319 (unité : produit). Effet estimé : retours DEF Vitalis évités : 70 % ; +6 points de NPS sur les acheteurs concernés\n- A2 Contrôle qualité renforcé à réception (échantillonnage 5 %) pour F07 : 180 000 DH pour 1 (unité : an). Effet estimé : taux de défaut F07 ramené à 8 %\n- A3 Retour à AtlasExpress pour la région Sud : 92 700 DH pour 10 300 (unité : colis (surcoût)). Effet estimé : livraison à temps Sud ramenée à 90 %\nTotal de ces actions : 1 666 680 DH (budget de référence 1 500 000 DH).\n\n### Hypothèses et limites\nLes thèmes sont prédits par le classifieur (F1 macro 0,92) ; les effets des actions sont ceux du catalogue (estimés, non mesurés chez NovaDar). Les verbatims illustrent les causes, ils ne les chiffrent pas.",
+    "controle": {
+      "nombres_verifies": 30,
+      "nombres_inconnus": [],
+      "citations": 7,
+      "citations_inconnues": [],
+      "droits": "ok",
+      "statut": "ok"
+    }
+  },
+  {
+    "id_execution": "87bc4751-9e40-478d-a3bd-db4dea3ee09c",
+    "role": "resp_logistique",
+    "question": "Montre-moi la livraison à temps par transporteur dans le Sud depuis 2025",
+    "etapes": [
+      {
+        "n": 1,
+        "outil": "interroger_kpi",
+        "arguments": {
+          "mesure": "taux_livraison_a_temps",
+          "axes": [
+            "mois",
+            "transporteur"
+          ],
+          "filtres": {
+            "region": "Sud"
+          },
+          "periode": {
+            "annee_debut": 2025,
+            "annee_fin": null
+          },
+          "comparaison": null,
+          "type_graphique": null,
+          "type_question": "kpi",
+          "mots_cles": [
+            "livraison à temps",
+            "transporteur",
+            "Sud",
+            "2025"
+          ]
+        },
+        "observation": {
+          "lignes": [
+            {
+              "mois": "2025-01-01",
+              "transporteur": "AtlasExpress",
+              "region": "Sud",
+              "annee": 2025,
+              "valeur": "89.8701298701298701"
+            },
+            {
+              "mois": "2025-02-01",
+              "transporteur": "AtlasExpress",
+              "region": "Sud",
+              "annee": 2025,
+              "valeur": "91.9141914191419142"
+            },
+            {
+              "mois": "2025-03-01",
+              "transporteur": "AtlasExpress",
+              "region": "Sud",
+              "annee": 2025,
+              "valeur": "90.9090909090909091"
+            },
+            {
+              "mois": "2025-04-01",
+              "transporteur": "AtlasExpress",
+              "region": "Sud",
+              "annee": 2025,
+              "valeur": "89.2458100558659218"
+            },
+            {
+              "mois": "2025-05-01",
+              "transporteur": "AtlasExpress",
+              "region": "Sud",
+              "annee": 2025,
+              "valeur": "91.7127071823204420"
+            },
+            {
+              "mois": "2025-06-01",
+              "transporteur": "AtlasExpress",
+              "region": "Sud",
+              "annee": 2025,
+              "valeur": "90.9090909090909091"
+            },
+            {
+              "mois": "2025-07-01",
+              "transporteur": "SahelLog",
+              "region": "Sud",
+              "annee": 2025,
+              "valeur": "70.0488997555012225"
+            },
+            {
+              "mois": "2025-08-01",
+              "transporteur": "SahelLog",
+              "region": "Sud",
+              "annee": 2025,
+              "valeur": "74.4186046511627907"
+            },
+            {
+              "mois": "2025-09-01",
+              "transporteur": "SahelLog",
+              "region": "Sud",
+              "annee": 2025,
+              "valeur": "69.1654879773691655"
+            },
+            {
+              "mois": "2025-10-01",
+              "transporteur": "SahelLog",
+              "region": "Sud",
+              "annee": 2025,
+              "valeur": "70.8333333333333333"
+            },
+            {
+              "mois": "2025-11-01",
+              "transporteur": "SahelLog",
+              "region": "Sud",
+              "annee": 2025,
+              "valeur": "71.5596330275229358"
+            },
+            {
+              "mois": "2025-12-01",
+              "transporteur": "SahelLog",
+              "region": "Sud",
+              "annee": 2025,
+              "valeur": "68.9581095596133190"
+            },
+            {
+              "mois": "2026-01-01",
+              "transporteur": "SahelLog",
+              "region": "Sud",
+              "annee": 2026,
+              "valeur": "72.0316622691292876"
+            },
+            {
+              "mois": "2026-02-01",
+              "transporteur": "SahelLog",
+              "region": "Sud",
+              "annee": 2026,
+              "valeur": "74.6153846153846154"
+            }
+          ],
+          "n": 14,
+          "provider": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b (llm)"
+        }
+      },
+      {
+        "n": 2,
+        "outil": "generer_graphique",
+        "arguments": {
+          "mesure": "taux_livraison_a_temps"
+        },
+        "observation": {
+          "type": "courbe",
+          "titre": "2025-02-01 AtlasExpress : valeur la plus élevée (91.9 %)",
+          "unite": "%",
+          "source": "semantique.v_kpi_livraison",
+          "regle": "évolution→courbe, comparaison→barres, répartition→barres 100 %, croisement→nuage",
+          "donnees": [
+            {
+              "mois": "2025-01-01",
+              "transporteur": "AtlasExpress",
+              "valeur": "89.8701298701298701"
+            },
+            {
+              "mois": "2025-02-01",
+              "transporteur": "AtlasExpress",
+              "valeur": "91.9141914191419142"
+            },
+            {
+              "mois": "2025-03-01",
+              "transporteur": "AtlasExpress",
+              "valeur": "90.9090909090909091"
+            },
+            {
+              "mois": "2025-04-01",
+              "transporteur": "AtlasExpress",
+              "valeur": "89.2458100558659218"
+            },
+            {
+              "mois": "2025-05-01",
+              "transporteur": "AtlasExpress",
+              "valeur": "91.7127071823204420"
+            },
+            {
+              "mois": "2025-06-01",
+              "transporteur": "AtlasExpress",
+              "valeur": "90.9090909090909091"
+            },
+            {
+              "mois": "2025-07-01",
+              "transporteur": "SahelLog",
+              "valeur": "70.0488997555012225"
+            },
+            {
+              "mois": "2025-08-01",
+              "transporteur": "SahelLog",
+              "valeur": "74.4186046511627907"
+            },
+            {
+              "mois": "2025-09-01",
+              "transporteur": "SahelLog",
+              "valeur": "69.1654879773691655"
+            },
+            {
+              "mois": "2025-10-01",
+              "transporteur": "SahelLog",
+              "valeur": "70.8333333333333333"
+            },
+            {
+              "mois": "2025-11-01",
+              "transporteur": "SahelLog",
+              "valeur": "71.5596330275229358"
+            },
+            {
+              "mois": "2025-12-01",
+              "transporteur": "SahelLog",
+              "valeur": "68.9581095596133190"
+            },
+            {
+              "mois": "2026-01-01",
+              "transporteur": "SahelLog",
+              "valeur": "72.0316622691292876"
+            },
+            {
+              "mois": "2026-02-01",
+              "transporteur": "SahelLog",
+              "valeur": "74.6153846153846154"
+            }
+          ]
+        }
+      },
+      {
+        "n": 3,
+        "outil": "rediger_synthese",
+        "arguments": {
+          "provider": "extractif (gabarit contrôlé)"
+        },
+        "observation": {
+          "synthese": "### Constat chiffré\nPour **taux_livraison_a_temps** (%), la valeur la plus élevée observée est **91,9 %** pour 2025-02-01 AtlasExpress.\nLa valeur la plus faible est **69,0 %** pour 2025-12-01 SahelLog.\n\n### Hypothèses et limites\nLes thèmes sont prédits par le classifieur (F1 macro 0,92) ; les effets des actions sont ceux du catalogue (estimés, non mesurés chez NovaDar). Les verbatims illustrent les causes, ils ne les chiffrent pas."
+        }
+      },
+      {
+        "n": 4,
+        "outil": "controleur",
+        "arguments": {},
+        "observation": {
+          "nombres_verifies": 3,
+          "nombres_inconnus": [],
+          "citations": 0,
+          "citations_inconnues": [],
+          "droits": "ok",
+          "statut": "ok"
+        }
+      }
+    ],
+    "statut": "à_valider",
+    "creation": "2026-12-31T17:54:23.725930",
+    "provider_interpretation": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b (llm)",
+    "graphique": {
+      "type": "courbe",
+      "titre": "2025-02-01 AtlasExpress : valeur la plus élevée (91.9 %)",
+      "unite": "%",
+      "source": "semantique.v_kpi_livraison",
+      "regle": "évolution→courbe, comparaison→barres, répartition→barres 100 %, croisement→nuage",
+      "donnees": [
+        {
+          "mois": "2025-01-01",
+          "transporteur": "AtlasExpress",
+          "valeur": "89.8701298701298701"
+        },
+        {
+          "mois": "2025-02-01",
+          "transporteur": "AtlasExpress",
+          "valeur": "91.9141914191419142"
+        },
+        {
+          "mois": "2025-03-01",
+          "transporteur": "AtlasExpress",
+          "valeur": "90.9090909090909091"
+        },
+        {
+          "mois": "2025-04-01",
+          "transporteur": "AtlasExpress",
+          "valeur": "89.2458100558659218"
+        },
+        {
+          "mois": "2025-05-01",
+          "transporteur": "AtlasExpress",
+          "valeur": "91.7127071823204420"
+        },
+        {
+          "mois": "2025-06-01",
+          "transporteur": "AtlasExpress",
+          "valeur": "90.9090909090909091"
+        },
+        {
+          "mois": "2025-07-01",
+          "transporteur": "SahelLog",
+          "valeur": "70.0488997555012225"
+        },
+        {
+          "mois": "2025-08-01",
+          "transporteur": "SahelLog",
+          "valeur": "74.4186046511627907"
+        },
+        {
+          "mois": "2025-09-01",
+          "transporteur": "SahelLog",
+          "valeur": "69.1654879773691655"
+        },
+        {
+          "mois": "2025-10-01",
+          "transporteur": "SahelLog",
+          "valeur": "70.8333333333333333"
+        },
+        {
+          "mois": "2025-11-01",
+          "transporteur": "SahelLog",
+          "valeur": "71.5596330275229358"
+        },
+        {
+          "mois": "2025-12-01",
+          "transporteur": "SahelLog",
+          "valeur": "68.9581095596133190"
+        },
+        {
+          "mois": "2026-01-01",
+          "transporteur": "SahelLog",
+          "valeur": "72.0316622691292876"
+        },
+        {
+          "mois": "2026-02-01",
+          "transporteur": "SahelLog",
+          "valeur": "74.6153846153846154"
+        }
+      ]
+    },
+    "sources": {},
+    "synthese_llm_info": {
+      "provider": "nvidia",
+      "modele": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "latence_ms": 5151,
+      "replis": [],
+      "reponse_vide": false
+    },
+    "controle_synthese_llm": {
+      "nombres_verifies": 56,
+      "nombres_inconnus": [
+        "15,49",
+        "22,95"
+      ],
+      "citations": 0,
+      "citations_inconnues": [],
+      "droits": "ok",
+      "statut": "echec"
+    },
+    "provider_synthese": "extractif (gabarit contrôlé)",
+    "synthese": "### Constat chiffré\nPour **taux_livraison_a_temps** (%), la valeur la plus élevée observée est **91,9 %** pour 2025-02-01 AtlasExpress.\nLa valeur la plus faible est **69,0 %** pour 2025-12-01 SahelLog.\n\n### Hypothèses et limites\nLes thèmes sont prédits par le classifieur (F1 macro 0,92) ; les effets des actions sont ceux du catalogue (estimés, non mesurés chez NovaDar). Les verbatims illustrent les causes, ils ne les chiffrent pas.",
+    "controle": {
+      "nombres_verifies": 3,
+      "nombres_inconnus": [],
+      "citations": 0,
+      "citations_inconnues": [],
+      "droits": "ok",
+      "statut": "ok"
+    }
+  }
+]
