@@ -1,0 +1,20 @@
+Profilage des sources : data/sources/novadar_donnees
+============================================================
+ventes: 75 fichiers, ~308782 lignes de données
+retours: 74 fichiers, ~18225 lignes de données
+livraisons: 74 fichiers, ~301144 lignes de données
+avis: 75 fichiers, ~37376 lignes de données
+nps: 74 fichiers, ~32886 lignes de données
+tickets: 74 fichiers, ~20025 lignes de données
+crm: 2 fichiers, ~158235 lignes de données
+referentiels: 8 fichiers, ~286 lignes de données
+documents: 11 fichiers, ~0 lignes de données
+
+Incidents / défauts repérés :
+- tickets vide 2026-01-14 : présent (0 octet)
+- fichiers ventes livrés deux fois '(1)' : ['ventes_20260115 (1).csv']
+- avis avec echelle=10 (à convertir /5) : 597
+- fiches clients 52700, doublons courriel normalisé : 700
+- documents par confidentialité : {'confidentiel': 3, 'public': 3, 'interne': 5}
+
+TOTAL lignes de données (tous flux) : ~876959
