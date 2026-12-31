@@ -1,0 +1,6 @@
+[groq] clé absente (GROQ_API_KEY) — maillon ignoré, repli suivant
+[nvidia] /models -> 200
+[ollama] http://localhost:11434 -> 200 ; modèles: ['qwen2.5-coder:7b', 'phi4-mini:latest', 'qwen3:4b', 'qwen2.5:0.5b']
+[nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b] génération en 0.8s -> {"mesure":"taux_retour","annee":2025}
+[ollama:phi4-mini] génération -> La réponse fournie est une instruction de base pour une réponse JSON, indiquant un état "ok
+SMOKE LLM: OK
