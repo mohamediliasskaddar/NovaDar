@@ -1,0 +1,22 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: ventes
+      - name: retours
+      - name: livraisons
+      - name: avis
+      - name: avis_annotes
+      - name: nps
+      - name: tickets
+      - name: clients
+      - name: segments_fidelite
+      - name: ref_produits
+      - name: ref_fournisseurs
+      - name: ref_transporteurs
+      - name: ref_villes
+      - name: ref_motifs_retour
+      - name: ref_themes
+      - name: ref_correspondance_codes_articles
+      - name: ref_catalogue_actions

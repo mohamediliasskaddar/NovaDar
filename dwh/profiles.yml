@@ -1,0 +1,12 @@
+novadar:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('NOVADAR_PG_HOST', 'localhost') }}"
+      port: "{{ env_var('NOVADAR_PG_PORT', '5432') | int }}"
+      dbname: "{{ env_var('NOVADAR_PG_DB', 'novadar') }}"
+      user: "{{ env_var('NOVADAR_PG_USER', 'novadar') }}"
+      password: "{{ env_var('NOVADAR_PG_PASSWORD', 'novadar') }}"
+      schema: argent
+      threads: 4

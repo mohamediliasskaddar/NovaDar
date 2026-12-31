@@ -1,0 +1,48 @@
+version: 2
+models:
+  - name: dim_date
+    columns:
+      - name: date
+        tests: [unique, not_null]
+  - name: dim_produit
+    columns:
+      - name: id_produit_dim
+        tests: [unique, not_null]
+      - name: sku
+        tests: [not_null]
+  - name: dim_client
+    columns:
+      - name: id_client_dim
+        tests: [unique, not_null]
+  - name: fait_vente
+    columns:
+      - name: id_commande
+        tests: [not_null]
+      - name: montant_net
+        tests: [not_null]
+  - name: fait_retour
+    columns:
+      - name: id_retour
+        tests: [unique, not_null]
+  - name: fait_avis
+    columns:
+      - name: id_avis
+        tests: [unique, not_null]
+      - name: note_sur5
+        tests: [not_null]
+  - name: fait_reponse_nps
+    columns:
+      - name: id_reponse
+        tests: [unique, not_null]
+  - name: fait_livraison
+    columns:
+      - name: id_commande
+        tests: [unique, not_null]
+  - name: fait_ticket
+    columns:
+      - name: id_ticket
+        tests: [unique, not_null]
+  - name: fait_theme_verbatim
+    columns:
+      - name: poids
+        tests: [not_null]

@@ -1,0 +1,152 @@
+[15:59:17] ▶ preparer_construction
+[15:59:17] ✔ preparer_construction
+[15:59:17] ▶ dbt run (schémas _build)
+[0m15:59:19  Found 35 models, 26 data tests, 17 sources, 484 macros
+[0m15:59:19  
+[0m15:59:19  Concurrency: 4 threads (target='dev')
+[0m15:59:19  
+[0m15:59:19  1 of 35 START sql table model or_build.dim_date ................................ [RUN]
+[0m15:59:19  2 of 35 START sql table model or_build.dim_geo ................................. [RUN]
+[0m15:59:19  3 of 35 START sql table model or_build.dim_motif_retour ........................ [RUN]
+[0m15:59:19  4 of 35 START sql table model or_build.dim_source_avis ......................... [RUN]
+[0m15:59:20  2 of 35 OK created sql table model or_build.dim_geo ............................ [[32mSELECT 13[0m in 0.25s]
+[0m15:59:20  4 of 35 OK created sql table model or_build.dim_source_avis .................... [[32mSELECT 3[0m in 0.25s]
+[0m15:59:20  1 of 35 OK created sql table model or_build.dim_date ........................... [[32mSELECT 1520[0m in 0.26s]
+[0m15:59:20  3 of 35 OK created sql table model or_build.dim_motif_retour ................... [[32mSELECT 6[0m in 0.26s]
+[0m15:59:20  5 of 35 START sql table model or_build.dim_theme ............................... [RUN]
+[0m15:59:20  6 of 35 START sql table model or_build.dim_transporteur ........................ [RUN]
+[0m15:59:20  7 of 35 START sql table model argent_build.int_client_mdm ...................... [RUN]
+[0m15:59:20  8 of 35 START sql table model argent_build.stg_avis ............................ [RUN]
+[0m15:59:20  5 of 35 OK created sql table model or_build.dim_theme .......................... [[32mSELECT 10[0m in 0.12s]
+[0m15:59:20  6 of 35 OK created sql table model or_build.dim_transporteur ................... [[32mSELECT 4[0m in 0.13s]
+[0m15:59:20  9 of 35 START sql table model argent_build.stg_avis_annotes .................... [RUN]
+[0m15:59:20  10 of 35 START sql table model argent_build.stg_livraisons ..................... [RUN]
+[0m15:59:20  9 of 35 OK created sql table model argent_build.stg_avis_annotes ............... [[32mSELECT 3000[0m in 0.11s]
+[0m15:59:20  11 of 35 START sql table model argent_build.stg_nps ............................ [RUN]
+[0m15:59:20  11 of 35 OK created sql table model argent_build.stg_nps ....................... [[32mSELECT 32886[0m in 0.24s]
+[0m15:59:20  12 of 35 START sql table model argent_build.stg_ref_produits ................... [RUN]
+[0m15:59:20  12 of 35 OK created sql table model argent_build.stg_ref_produits .............. [[32mSELECT 123[0m in 0.06s]
+[0m15:59:20  13 of 35 START sql table model argent_build.stg_retours ........................ [RUN]
+[0m15:59:21  8 of 35 OK created sql table model argent_build.stg_avis ....................... [[32mSELECT 34108[0m in 0.76s]
+[0m15:59:21  13 of 35 OK created sql table model argent_build.stg_retours ................... [[32mSELECT 18225[0m in 0.21s]
+[0m15:59:21  14 of 35 START sql table model argent_build.stg_tickets ........................ [RUN]
+[0m15:59:21  15 of 35 START sql table model argent_build.stg_ventes ......................... [RUN]
+[0m15:59:21  7 of 35 OK created sql table model argent_build.int_client_mdm ................. [[32mSELECT 52700[0m in 0.81s]
+[0m15:59:21  16 of 35 START sql view model semantique_build.v_publication ................... [RUN]
+[0m15:59:21  16 of 35 OK created sql view model semantique_build.v_publication .............. [[32mCREATE VIEW[0m in 0.13s]
+[0m15:59:21  17 of 35 START sql table model or_build.dim_produit ............................ [RUN]
+[0m15:59:21  17 of 35 OK created sql table model or_build.dim_produit ....................... [[32mSELECT 124[0m in 0.08s]
+[0m15:59:21  18 of 35 START sql table model argent_build.stg_clients ........................ [RUN]
+[0m15:59:21  14 of 35 OK created sql table model argent_build.stg_tickets ................... [[32mSELECT 20025[0m in 0.39s]
+[0m15:59:21  19 of 35 START sql table model argent_build.stg_segments ....................... [RUN]
+[0m15:59:21  19 of 35 OK created sql table model argent_build.stg_segments .................. [[32mSELECT 105535[0m in 0.47s]
+[0m15:59:21  20 of 35 START sql table model or_build.dim_categorie_ticket ................... [RUN]
+[0m15:59:22  20 of 35 OK created sql table model or_build.dim_categorie_ticket .............. [[32mSELECT 7[0m in 0.10s]
+[0m15:59:22  18 of 35 OK created sql table model argent_build.stg_clients ................... [[32mSELECT 52000[0m in 0.71s]
+[0m15:59:22  21 of 35 START sql table model or_build.dim_priorite ........................... [RUN]
+[0m15:59:22  22 of 35 START sql table model or_build.dim_client ............................. [RUN]
+[0m15:59:22  21 of 35 OK created sql table model or_build.dim_priorite ...................... [[32mSELECT 4[0m in 0.09s]
+[0m15:59:22  10 of 35 OK created sql table model argent_build.stg_livraisons ................ [[32mSELECT 296847[0m in 2.59s]
+[0m15:59:23  15 of 35 OK created sql table model argent_build.stg_ventes .................... [[32mSELECT 308555[0m in 2.05s]
+[0m15:59:23  23 of 35 START sql table model argent_build.anomalies .......................... [RUN]
+[0m15:59:23  24 of 35 START sql table model or_build.dim_canal .............................. [RUN]
+[0m15:59:23  24 of 35 OK created sql table model or_build.dim_canal ......................... [[32mSELECT 7[0m in 0.19s]
+[0m15:59:23  23 of 35 OK created sql table model argent_build.anomalies ..................... [[32mSELECT 0[0m in 0.27s]
+[0m15:59:24  22 of 35 OK created sql table model or_build.dim_client ........................ [[32mSELECT 120664[0m in 2.53s]
+[0m15:59:24  25 of 35 START sql table model or_build.fait_ticket ............................ [RUN]
+[0m15:59:24  26 of 35 START sql table model or_build.fait_vente ............................. [RUN]
+[0m15:59:26  25 of 35 OK created sql table model or_build.fait_ticket ....................... [[32mSELECT 20025[0m in 1.85s]
+[0m15:59:26  26 of 35 OK created sql table model or_build.fait_vente ........................ [[32mSELECT 308555[0m in 2.40s]
+[0m15:59:26  27 of 35 START sql table model or_build.fait_avis .............................. [RUN]
+[0m15:59:26  28 of 35 START sql table model or_build.fait_livraison ......................... [RUN]
+[0m15:59:26  29 of 35 START sql table model or_build.fait_reponse_nps ....................... [RUN]
+[0m15:59:26  30 of 35 START sql table model or_build.fait_retour ............................ [RUN]
+[0m15:59:29  30 of 35 OK created sql table model or_build.fait_retour ....................... [[32mSELECT 18225[0m in 2.72s]
+[0m15:59:29  31 of 35 START sql view model semantique_build.v_taux_retour ................... [RUN]
+[0m15:59:29  31 of 35 OK created sql view model semantique_build.v_taux_retour .............. [[32mCREATE VIEW[0m in 0.07s]
+[0m15:59:30  28 of 35 OK created sql table model or_build.fait_livraison .................... [[32mSELECT 147334[0m in 3.75s]
+[0m15:59:30  27 of 35 OK created sql table model or_build.fait_avis ......................... [[32mSELECT 34108[0m in 3.84s]
+[0m15:59:30  32 of 35 START sql table model or_build.fait_satisfaction_produit_mois ......... [RUN]
+[0m15:59:30  33 of 35 START sql table model or_build.fait_theme_verbatim .................... [RUN]
+[0m15:59:30  34 of 35 START sql view model semantique_build.v_note_avis ..................... [RUN]
+[0m15:59:30  29 of 35 OK created sql table model or_build.fait_reponse_nps .................. [[32mSELECT 32886[0m in 3.88s]
+[0m15:59:30  35 of 35 START sql view model semantique_build.v_nps ........................... [RUN]
+[0m15:59:30  34 of 35 OK created sql view model semantique_build.v_note_avis ................ [[32mCREATE VIEW[0m in 0.14s]
+[0m15:59:30  35 of 35 OK created sql view model semantique_build.v_nps ...................... [[32mCREATE VIEW[0m in 0.11s]
+[0m15:59:31  33 of 35 OK created sql table model or_build.fait_theme_verbatim ............... [[32mSELECT 3378[0m in 0.30s]
+[0m16:01:34  32 of 35 OK created sql table model or_build.fait_satisfaction_produit_mois .... [[32mSELECT 6000[0m in 124.13s]
+[0m16:01:34  
+[0m16:01:34  Finished running 31 table models, 4 view models in 0 hours 2 minutes and 15.16 seconds (135.16s).
+[0m16:01:35  
+[0m16:01:35  [32mCompleted successfully[0m
+[0m16:01:35  
+[0m16:01:35  Done. PASS=35 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=35
+[16:01:35] ✔ dbt run (schémas _build)
+[16:01:35] ▶ dbt test
+[0m16:01:37  Running with dbt=1.13.0-b1
+[0m16:01:37  Registered adapter: postgres=1.11.0
+[0m16:01:38  Found 35 models, 26 data tests, 17 sources, 484 macros
+[0m16:01:38  
+[0m16:01:38  Concurrency: 4 threads (target='dev')
+[0m16:01:38  
+[0m16:01:38  1 of 26 START test not_null_dim_client_id_client_dim ........................... [RUN]
+[0m16:01:38  2 of 26 START test not_null_dim_date_date ...................................... [RUN]
+[0m16:01:38  3 of 26 START test not_null_dim_produit_id_produit_dim ......................... [RUN]
+[0m16:01:38  4 of 26 START test not_null_dim_produit_sku .................................... [RUN]
+[0m16:01:38  2 of 26 PASS not_null_dim_date_date ............................................ [[32mPASS[0m in 0.16s]
+[0m16:01:38  3 of 26 PASS not_null_dim_produit_id_produit_dim ............................... [[32mPASS[0m in 0.16s]
+[0m16:01:38  4 of 26 PASS not_null_dim_produit_sku .......................................... [[32mPASS[0m in 0.16s]
+[0m16:01:38  5 of 26 START test not_null_fait_avis_id_avis .................................. [RUN]
+[0m16:01:38  1 of 26 PASS not_null_dim_client_id_client_dim ................................. [[32mPASS[0m in 0.17s]
+[0m16:01:38  6 of 26 START test not_null_fait_avis_note_sur5 ................................ [RUN]
+[0m16:01:38  7 of 26 START test not_null_fait_livraison_id_commande ......................... [RUN]
+[0m16:01:38  8 of 26 START test not_null_fait_reponse_nps_id_reponse ........................ [RUN]
+[0m16:01:38  5 of 26 PASS not_null_fait_avis_id_avis ........................................ [[32mPASS[0m in 0.13s]
+[0m16:01:38  8 of 26 PASS not_null_fait_reponse_nps_id_reponse .............................. [[32mPASS[0m in 0.21s]
+[0m16:01:38  9 of 26 START test not_null_fait_retour_id_retour .............................. [RUN]
+[0m16:01:38  6 of 26 PASS not_null_fait_avis_note_sur5 ...................................... [[32mPASS[0m in 0.23s]
+[0m16:01:38  7 of 26 PASS not_null_fait_livraison_id_commande ............................... [[32mPASS[0m in 0.23s]
+[0m16:01:38  10 of 26 START test not_null_fait_theme_verbatim_poids ......................... [RUN]
+[0m16:01:38  11 of 26 START test not_null_fait_ticket_id_ticket ............................. [RUN]
+[0m16:01:38  12 of 26 START test not_null_fait_vente_id_commande ............................ [RUN]
+[0m16:01:39  9 of 26 PASS not_null_fait_retour_id_retour .................................... [[32mPASS[0m in 0.18s]
+[0m16:01:39  10 of 26 PASS not_null_fait_theme_verbatim_poids ............................... [[32mPASS[0m in 0.18s]
+[0m16:01:39  11 of 26 PASS not_null_fait_ticket_id_ticket ................................... [[32mPASS[0m in 0.13s]
+[0m16:01:39  12 of 26 PASS not_null_fait_vente_id_commande .................................. [[32mPASS[0m in 0.14s]
+[0m16:01:39  13 of 26 START test not_null_fait_vente_montant_net ............................ [RUN]
+[0m16:01:39  14 of 26 START test test_aucun_telephone_ni_courriel ........................... [RUN]
+[0m16:01:39  15 of 26 START test test_bornes_notes_poids .................................... [RUN]
+[0m16:01:39  16 of 26 START test test_pont_poids_somme_1 .................................... [RUN]
+[0m16:01:39  16 of 26 PASS test_pont_poids_somme_1 .......................................... [[32mPASS[0m in 0.07s]
+[0m16:01:39  17 of 26 START test test_reperes_2024_2025 ..................................... [RUN]
+[0m16:01:39  15 of 26 PASS test_bornes_notes_poids .......................................... [[32mPASS[0m in 0.12s]
+[0m16:01:39  13 of 26 PASS not_null_fait_vente_montant_net .................................. [[32mPASS[0m in 0.13s]
+[0m16:01:39  18 of 26 START test test_scd2_blender_vitalis .................................. [RUN]
+[0m16:01:39  19 of 26 START test unique_dim_client_id_client_dim ............................ [RUN]
+[0m16:01:39  14 of 26 PASS test_aucun_telephone_ni_courriel ................................. [[32mPASS[0m in 0.23s]
+[0m16:01:39  20 of 26 START test unique_dim_date_date ....................................... [RUN]
+[0m16:01:39  18 of 26 PASS test_scd2_blender_vitalis ........................................ [[32mPASS[0m in 0.13s]
+[0m16:01:39  21 of 26 START test unique_dim_produit_id_produit_dim .......................... [RUN]
+[0m16:01:39  20 of 26 PASS unique_dim_date_date ............................................. [[32mPASS[0m in 0.07s]
+[0m16:01:39  22 of 26 START test unique_fait_avis_id_avis ................................... [RUN]
+[0m16:01:39  21 of 26 PASS unique_dim_produit_id_produit_dim ................................ [[32mPASS[0m in 0.06s]
+[0m16:01:39  19 of 26 PASS unique_dim_client_id_client_dim .................................. [[32mPASS[0m in 0.19s]
+[0m16:01:39  23 of 26 START test unique_fait_livraison_id_commande .......................... [RUN]
+[0m16:01:39  24 of 26 START test unique_fait_reponse_nps_id_reponse ......................... [RUN]
+[0m16:01:39  22 of 26 PASS unique_fait_avis_id_avis ......................................... [[32mPASS[0m in 0.11s]
+[0m16:01:39  24 of 26 PASS unique_fait_reponse_nps_id_reponse ............................... [[32mPASS[0m in 0.09s]
+[0m16:01:39  25 of 26 START test unique_fait_retour_id_retour ............................... [RUN]
+[0m16:01:39  26 of 26 START test unique_fait_ticket_id_ticket ............................... [RUN]
+[0m16:01:39  26 of 26 PASS unique_fait_ticket_id_ticket ..................................... [[32mPASS[0m in 0.08s]
+[0m16:01:39  25 of 26 PASS unique_fait_retour_id_retour ..................................... [[32mPASS[0m in 0.10s]
+[0m16:01:39  23 of 26 PASS unique_fait_livraison_id_commande ................................ [[32mPASS[0m in 0.20s]
+[0m16:01:40  17 of 26 PASS test_reperes_2024_2025 ........................................... [[32mPASS[0m in 1.70s]
+[0m16:01:40  
+[0m16:01:40  Finished running 26 data tests in 0 hours 0 minutes and 2.60 seconds (2.60s).
+[0m16:01:40  
+[0m16:01:40  [32mCompleted successfully[0m
+[0m16:01:40  
+[0m16:01:40  Done. PASS=26 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=26
+[16:01:41] ✔ dbt test
+[16:01:41] ▶ publier (bascule atomique)
+[16:01:41] ✔ publier (bascule atomique)

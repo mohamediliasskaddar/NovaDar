@@ -1,0 +1,312 @@
+IGNORÉ (déjà chargé) ventes/ventes_20260101.csv
+IGNORÉ (déjà chargé) retours/retours_20260101.csv
+IGNORÉ (déjà chargé) livraisons/livraisons_20260101.jsonl
+IGNORÉ (déjà chargé) avis/avis_20260101.jsonl
+IGNORÉ (déjà chargé) nps/nps_20260101.csv
+IGNORÉ (déjà chargé) tickets/tickets_20260101.csv
+IGNORÉ (déjà chargé) ventes/ventes_20260102.csv
+IGNORÉ (déjà chargé) retours/retours_20260102.csv
+IGNORÉ (déjà chargé) livraisons/livraisons_20260102.jsonl
+IGNORÉ (déjà chargé) avis/avis_20260102.jsonl
+IGNORÉ (déjà chargé) nps/nps_20260102.csv
+IGNORÉ (déjà chargé) tickets/tickets_20260102.csv
+IGNORÉ (déjà chargé) ventes/ventes_20260103.csv
+IGNORÉ (déjà chargé) retours/retours_20260103.csv
+IGNORÉ (déjà chargé) livraisons/livraisons_20260103.jsonl
+IGNORÉ (déjà chargé) avis/avis_20260103.jsonl
+IGNORÉ (déjà chargé) nps/nps_20260103.csv
+IGNORÉ (déjà chargé) tickets/tickets_20260103.csv
+IGNORÉ (déjà chargé) ventes/ventes_20260104.csv
+IGNORÉ (déjà chargé) retours/retours_20260104.csv
+IGNORÉ (déjà chargé) livraisons/livraisons_20260104.jsonl
+IGNORÉ (déjà chargé) avis/avis_20260104.jsonl
+IGNORÉ (déjà chargé) nps/nps_20260104.csv
+IGNORÉ (déjà chargé) tickets/tickets_20260104.csv
+IGNORÉ (déjà chargé) ventes/ventes_20260105.csv
+IGNORÉ (déjà chargé) retours/retours_20260105.csv
+IGNORÉ (déjà chargé) livraisons/livraisons_20260105.jsonl
+IGNORÉ (déjà chargé) avis/avis_20260105.jsonl
+IGNORÉ (déjà chargé) nps/nps_20260105.csv
+IGNORÉ (déjà chargé) tickets/tickets_20260105.csv
+IGNORÉ (déjà chargé) ventes/ventes_20260106.csv
+IGNORÉ (déjà chargé) retours/retours_20260106.csv
+IGNORÉ (déjà chargé) livraisons/livraisons_20260106.jsonl
+IGNORÉ (déjà chargé) avis/avis_20260106.jsonl
+IGNORÉ (déjà chargé) nps/nps_20260106.csv
+IGNORÉ (déjà chargé) tickets/tickets_20260106.csv
+IGNORÉ (déjà chargé) ventes/ventes_20260107.csv
+IGNORÉ (déjà chargé) retours/retours_20260107.csv
+IGNORÉ (déjà chargé) livraisons/livraisons_20260107.jsonl
+IGNORÉ (déjà chargé) avis/avis_20260107.jsonl
+IGNORÉ (déjà chargé) nps/nps_20260107.csv
+IGNORÉ (déjà chargé) tickets/tickets_20260107.csv
+IGNORÉ (déjà chargé) ventes/ventes_20260108.csv
+IGNORÉ (déjà chargé) retours/retours_20260108.csv
+IGNORÉ (déjà chargé) livraisons/livraisons_20260108.jsonl
+IGNORÉ (déjà chargé) avis/avis_20260108.jsonl
+IGNORÉ (déjà chargé) nps/nps_20260108.csv
+IGNORÉ (déjà chargé) tickets/tickets_20260108.csv
+IGNORÉ (déjà chargé) ventes/ventes_20260109.csv
+IGNORÉ (déjà chargé) retours/retours_20260109.csv
+IGNORÉ (déjà chargé) livraisons/livraisons_20260109.jsonl
+IGNORÉ (déjà chargé) avis/avis_20260109.jsonl
+IGNORÉ (déjà chargé) nps/nps_20260109.csv
+IGNORÉ (déjà chargé) tickets/tickets_20260109.csv
+IGNORÉ (déjà chargé) ventes/ventes_20260110.csv
+IGNORÉ (déjà chargé) retours/retours_20260110.csv
+IGNORÉ (déjà chargé) livraisons/livraisons_20260110.jsonl
+IGNORÉ (déjà chargé) avis/avis_20260110.jsonl
+IGNORÉ (déjà chargé) nps/nps_20260110.csv
+IGNORÉ (déjà chargé) tickets/tickets_20260110.csv
+IGNORÉ (déjà chargé) ventes/ventes_20260111.csv
+IGNORÉ (déjà chargé) retours/retours_20260111.csv
+IGNORÉ (déjà chargé) livraisons/livraisons_20260111.jsonl
+IGNORÉ (déjà chargé) avis/avis_20260111.jsonl
+IGNORÉ (déjà chargé) nps/nps_20260111.csv
+CHARGÉ tickets/tickets_20260111.csv : 18 lignes
+CHARGÉ ventes/ventes_20260112.csv : 227 lignes
+CHARGÉ retours/retours_20260112.csv : 19 lignes
+CHARGÉ livraisons/livraisons_20260112.jsonl : 204 lignes
+CHARGÉ avis/avis_20260112.jsonl : 27 lignes
+CHARGÉ nps/nps_20260112.csv : 29 lignes
+CHARGÉ tickets/tickets_20260112.csv : 15 lignes
+CHARGÉ ventes/ventes_20260113.csv : 231 lignes
+CHARGÉ retours/retours_20260113.csv : 24 lignes
+CHARGÉ livraisons/livraisons_20260113.jsonl : 226 lignes
+CHARGÉ avis/avis_20260113.jsonl : 40 lignes
+CHARGÉ nps/nps_20260113.csv : 27 lignes
+CHARGÉ tickets/tickets_20260113.csv : 16 lignes
+CHARGÉ ventes/ventes_20260114.csv : 215 lignes
+CHARGÉ retours/retours_20260114.csv : 23 lignes
+CHARGÉ livraisons/livraisons_20260114.jsonl : 227 lignes
+CHARGÉ avis/avis_20260114.jsonl : 26 lignes
+CHARGÉ nps/nps_20260114.csv : 20 lignes
+BLOQUÉ (vide) tickets/tickets_20260114.csv
+CHARGÉ ventes/ventes_20260115 (1).csv : 227 lignes
+IGNORÉ (déjà chargé) ventes/ventes_20260115.csv
+CHARGÉ retours/retours_20260115.csv : 19 lignes
+CHARGÉ livraisons/livraisons_20260115.jsonl : 224 lignes
+CHARGÉ avis/avis_20260115.jsonl : 42 lignes
+CHARGÉ nps/nps_20260115.csv : 19 lignes
+CHARGÉ ventes/ventes_20260116.csv : 224 lignes
+CHARGÉ retours/retours_20260116.csv : 18 lignes
+CHARGÉ livraisons/livraisons_20260116.jsonl : 227 lignes
+CHARGÉ avis/avis_20260116.jsonl : 28 lignes
+CHARGÉ nps/nps_20260116.csv : 23 lignes
+CHARGÉ ventes/ventes_20260117.csv : 222 lignes
+CHARGÉ retours/retours_20260117.csv : 18 lignes
+CHARGÉ livraisons/livraisons_20260117.jsonl : 217 lignes
+CHARGÉ avis/avis_20260117.jsonl : 27 lignes
+CHARGÉ nps/nps_20260117.csv : 28 lignes
+CHARGÉ ventes/ventes_20260118.csv : 234 lignes
+CHARGÉ retours/retours_20260118.csv : 17 lignes
+CHARGÉ livraisons/livraisons_20260118.jsonl : 221 lignes
+CHARGÉ avis/avis_20260118.jsonl : 25 lignes
+CHARGÉ nps/nps_20260118.csv : 25 lignes
+CHARGÉ ventes/ventes_20260119.csv : 238 lignes
+CHARGÉ retours/retours_20260119.csv : 16 lignes
+CHARGÉ livraisons/livraisons_20260119.jsonl : 222 lignes
+CHARGÉ avis/avis_20260119.jsonl : 19 lignes
+CHARGÉ nps/nps_20260119.csv : 30 lignes
+CHARGÉ ventes/ventes_20260120.csv : 199 lignes
+CHARGÉ retours/retours_20260120.csv : 13 lignes
+CHARGÉ livraisons/livraisons_20260120.jsonl : 203 lignes
+CHARGÉ avis/avis_20260120.jsonl : 25 lignes
+CHARGÉ nps/nps_20260120.csv : 17 lignes
+CHARGÉ ventes/ventes_20260121.csv : 215 lignes
+CHARGÉ retours/retours_20260121.csv : 17 lignes
+CHARGÉ livraisons/livraisons_20260121.jsonl : 214 lignes
+CHARGÉ avis/avis_20260121.jsonl : 39 lignes
+CHARGÉ nps/nps_20260121.csv : 26 lignes
+CHARGÉ ventes/ventes_20260122.csv : 250 lignes
+CHARGÉ retours/retours_20260122.csv : 16 lignes
+CHARGÉ livraisons/livraisons_20260122.jsonl : 223 lignes
+CHARGÉ avis/avis_20260122.jsonl : 26 lignes
+CHARGÉ nps/nps_20260122.csv : 26 lignes
+CHARGÉ ventes/ventes_20260123.csv : 284 lignes
+CHARGÉ retours/retours_20260123.csv : 18 lignes
+CHARGÉ livraisons/livraisons_20260123.jsonl : 226 lignes
+CHARGÉ avis/avis_20260123.jsonl : 32 lignes
+CHARGÉ nps/nps_20260123.csv : 29 lignes
+CHARGÉ ventes/ventes_20260124.csv : 223 lignes
+CHARGÉ retours/retours_20260124.csv : 19 lignes
+CHARGÉ livraisons/livraisons_20260124.jsonl : 250 lignes
+CHARGÉ avis/avis_20260124.jsonl : 29 lignes
+CHARGÉ nps/nps_20260124.csv : 22 lignes
+CHARGÉ ventes/ventes_20260125.csv : 223 lignes
+CHARGÉ retours/retours_20260125.csv : 18 lignes
+CHARGÉ livraisons/livraisons_20260125.jsonl : 230 lignes
+CHARGÉ avis/avis_20260125.jsonl : 33 lignes
+CHARGÉ nps/nps_20260125.csv : 33 lignes
+CHARGÉ ventes/ventes_20260126.csv : 213 lignes
+CHARGÉ retours/retours_20260126.csv : 10 lignes
+CHARGÉ livraisons/livraisons_20260126.jsonl : 248 lignes
+CHARGÉ avis/avis_20260126.jsonl : 22 lignes
+CHARGÉ nps/nps_20260126.csv : 23 lignes
+CHARGÉ ventes/ventes_20260127.csv : 237 lignes
+CHARGÉ retours/retours_20260127.csv : 15 lignes
+CHARGÉ livraisons/livraisons_20260127.jsonl : 221 lignes
+CHARGÉ avis/avis_20260127.jsonl : 23 lignes
+CHARGÉ nps/nps_20260127.csv : 26 lignes
+CHARGÉ ventes/ventes_20260128.csv : 223 lignes
+CHARGÉ retours/retours_20260128.csv : 18 lignes
+CHARGÉ livraisons/livraisons_20260128.jsonl : 258 lignes
+CHARGÉ avis/avis_20260128.jsonl : 23 lignes
+CHARGÉ nps/nps_20260128.csv : 23 lignes
+CHARGÉ ventes/ventes_20260129.csv : 263 lignes
+CHARGÉ retours/retours_20260129.csv : 19 lignes
+CHARGÉ livraisons/livraisons_20260129.jsonl : 222 lignes
+CHARGÉ avis/avis_20260129.jsonl : 33 lignes
+CHARGÉ nps/nps_20260129.csv : 15 lignes
+CHARGÉ ventes/ventes_20260130.csv : 237 lignes
+CHARGÉ retours/retours_20260130.csv : 22 lignes
+CHARGÉ livraisons/livraisons_20260130.jsonl : 254 lignes
+CHARGÉ avis/avis_20260130.jsonl : 21 lignes
+CHARGÉ nps/nps_20260130.csv : 27 lignes
+CHARGÉ ventes/ventes_20260131.csv : 258 lignes
+CHARGÉ retours/retours_20260131.csv : 13 lignes
+CHARGÉ livraisons/livraisons_20260131.jsonl : 257 lignes
+CHARGÉ avis/avis_20260131.jsonl : 31 lignes
+CHARGÉ nps/nps_20260131.csv : 25 lignes
+CHARGÉ ventes/ventes_20260201.csv : 193 lignes
+CHARGÉ retours/retours_20260201.csv : 16 lignes
+CHARGÉ livraisons/livraisons_20260201.jsonl : 274 lignes
+CHARGÉ avis/avis_20260201.jsonl : 30 lignes
+CHARGÉ nps/nps_20260201.csv : 26 lignes
+CHARGÉ ventes/ventes_20260202.csv : 200 lignes
+CHARGÉ retours/retours_20260202.csv : 21 lignes
+CHARGÉ livraisons/livraisons_20260202.jsonl : 218 lignes
+CHARGÉ avis/avis_20260202.jsonl : 29 lignes
+CHARGÉ nps/nps_20260202.csv : 22 lignes
+CHARGÉ ventes/ventes_20260203.csv : 206 lignes
+CHARGÉ retours/retours_20260203.csv : 11 lignes
+CHARGÉ livraisons/livraisons_20260203.jsonl : 220 lignes
+CHARGÉ avis/avis_20260203.jsonl : 26 lignes
+CHARGÉ nps/nps_20260203.csv : 26 lignes
+CHARGÉ ventes/ventes_20260204.csv : 191 lignes
+CHARGÉ retours/retours_20260204.csv : 20 lignes
+CHARGÉ livraisons/livraisons_20260204.jsonl : 195 lignes
+CHARGÉ avis/avis_20260204.jsonl : 24 lignes
+CHARGÉ nps/nps_20260204.csv : 20 lignes
+CHARGÉ ventes/ventes_20260205.csv : 185 lignes
+CHARGÉ retours/retours_20260205.csv : 12 lignes
+CHARGÉ livraisons/livraisons_20260205.jsonl : 198 lignes
+CHARGÉ avis/avis_20260205.jsonl : 29 lignes
+CHARGÉ nps/nps_20260205.csv : 27 lignes
+CHARGÉ ventes/ventes_20260206.csv : 195 lignes
+CHARGÉ retours/retours_20260206.csv : 18 lignes
+CHARGÉ livraisons/livraisons_20260206.jsonl : 200 lignes
+CHARGÉ avis/avis_20260206.jsonl : 25 lignes
+CHARGÉ nps/nps_20260206.csv : 29 lignes
+CHARGÉ ventes/ventes_20260207.csv : 227 lignes
+CHARGÉ retours/retours_20260207.csv : 14 lignes
+CHARGÉ livraisons/livraisons_20260207.jsonl : 213 lignes
+CHARGÉ avis/avis_20260207.jsonl : 34 lignes
+CHARGÉ nps/nps_20260207.csv : 34 lignes
+CHARGÉ ventes/ventes_20260208.csv : 206 lignes
+CHARGÉ retours/retours_20260208.csv : 18 lignes
+CHARGÉ livraisons/livraisons_20260208.jsonl : 187 lignes
+CHARGÉ avis/avis_20260208.jsonl : 32 lignes
+CHARGÉ nps/nps_20260208.csv : 29 lignes
+CHARGÉ ventes/ventes_20260209.csv : 229 lignes
+CHARGÉ retours/retours_20260209.csv : 21 lignes
+CHARGÉ livraisons/livraisons_20260209.jsonl : 203 lignes
+CHARGÉ avis/avis_20260209.jsonl : 13 lignes
+CHARGÉ nps/nps_20260209.csv : 24 lignes
+CHARGÉ ventes/ventes_20260210.csv : 202 lignes
+CHARGÉ retours/retours_20260210.csv : 15 lignes
+CHARGÉ livraisons/livraisons_20260210.jsonl : 232 lignes
+CHARGÉ avis/avis_20260210.jsonl : 27 lignes
+CHARGÉ nps/nps_20260210.csv : 36 lignes
+CHARGÉ ventes/ventes_20260211.csv : 210 lignes
+CHARGÉ retours/retours_20260211.csv : 19 lignes
+CHARGÉ livraisons/livraisons_20260211.jsonl : 197 lignes
+CHARGÉ avis/avis_20260211.jsonl : 37 lignes
+CHARGÉ nps/nps_20260211.csv : 24 lignes
+CHARGÉ ventes/ventes_20260212.csv : 217 lignes
+CHARGÉ retours/retours_20260212.csv : 20 lignes
+CHARGÉ livraisons/livraisons_20260212.jsonl : 207 lignes
+CHARGÉ avis/avis_20260212.jsonl : 20 lignes
+CHARGÉ nps/nps_20260212.csv : 23 lignes
+CHARGÉ ventes/ventes_20260213.csv : 203 lignes
+CHARGÉ retours/retours_20260213.csv : 17 lignes
+CHARGÉ livraisons/livraisons_20260213.jsonl : 232 lignes
+CHARGÉ avis/avis_20260213.jsonl : 21 lignes
+CHARGÉ nps/nps_20260213.csv : 27 lignes
+CHARGÉ ventes/ventes_20260214.csv : 181 lignes
+CHARGÉ retours/retours_20260214.csv : 18 lignes
+CHARGÉ livraisons/livraisons_20260214.jsonl : 204 lignes
+CHARGÉ avis/avis_20260214.jsonl : 30 lignes
+CHARGÉ nps/nps_20260214.csv : 20 lignes
+CHARGÉ ventes/ventes_20260215.csv : 189 lignes
+CHARGÉ retours/retours_20260215.csv : 17 lignes
+CHARGÉ livraisons/livraisons_20260215.jsonl : 173 lignes
+CHARGÉ avis/avis_20260215.jsonl : 32 lignes
+CHARGÉ nps/nps_20260215.csv : 29 lignes
+CHARGÉ ventes/ventes_20260216.csv : 188 lignes
+CHARGÉ retours/retours_20260216.csv : 14 lignes
+CHARGÉ livraisons/livraisons_20260216.jsonl : 204 lignes
+CHARGÉ avis/avis_20260216.jsonl : 27 lignes
+CHARGÉ nps/nps_20260216.csv : 21 lignes
+CHARGÉ ventes/ventes_20260217.csv : 200 lignes
+CHARGÉ retours/retours_20260217.csv : 16 lignes
+CHARGÉ livraisons/livraisons_20260217.jsonl : 173 lignes
+CHARGÉ avis/avis_20260217.jsonl : 28 lignes
+CHARGÉ nps/nps_20260217.csv : 27 lignes
+CHARGÉ ventes/ventes_20260218.csv : 240 lignes
+CHARGÉ retours/retours_20260218.csv : 16 lignes
+CHARGÉ livraisons/livraisons_20260218.jsonl : 194 lignes
+CHARGÉ avis/avis_20260218.jsonl : 35 lignes
+CHARGÉ nps/nps_20260218.csv : 17 lignes
+CHARGÉ ventes/ventes_20260219.csv : 215 lignes
+CHARGÉ retours/retours_20260219.csv : 21 lignes
+CHARGÉ livraisons/livraisons_20260219.jsonl : 225 lignes
+CHARGÉ avis/avis_20260219.jsonl : 22 lignes
+CHARGÉ nps/nps_20260219.csv : 19 lignes
+CHARGÉ ventes/ventes_20260220.csv : 230 lignes
+CHARGÉ retours/retours_20260220.csv : 10 lignes
+CHARGÉ livraisons/livraisons_20260220.jsonl : 211 lignes
+CHARGÉ avis/avis_20260220.jsonl : 24 lignes
+CHARGÉ nps/nps_20260220.csv : 32 lignes
+CHARGÉ ventes/ventes_20260221.csv : 230 lignes
+CHARGÉ retours/retours_20260221.csv : 11 lignes
+CHARGÉ livraisons/livraisons_20260221.jsonl : 227 lignes
+CHARGÉ avis/avis_20260221.jsonl : 28 lignes
+CHARGÉ nps/nps_20260221.csv : 26 lignes
+CHARGÉ ventes/ventes_20260222.csv : 229 lignes
+CHARGÉ retours/retours_20260222.csv : 18 lignes
+CHARGÉ livraisons/livraisons_20260222.jsonl : 249 lignes
+CHARGÉ avis/avis_20260222.jsonl : 27 lignes
+CHARGÉ nps/nps_20260222.csv : 21 lignes
+CHARGÉ ventes/ventes_20260223.csv : 206 lignes
+CHARGÉ retours/retours_20260223.csv : 20 lignes
+CHARGÉ livraisons/livraisons_20260223.jsonl : 221 lignes
+CHARGÉ avis/avis_20260223.jsonl : 35 lignes
+CHARGÉ nps/nps_20260223.csv : 29 lignes
+CHARGÉ ventes/ventes_20260224.csv : 202 lignes
+CHARGÉ retours/retours_20260224.csv : 17 lignes
+CHARGÉ livraisons/livraisons_20260224.jsonl : 232 lignes
+CHARGÉ avis/avis_20260224.jsonl : 26 lignes
+CHARGÉ nps/nps_20260224.csv : 15 lignes
+CHARGÉ ventes/ventes_20260225.csv : 238 lignes
+CHARGÉ retours/retours_20260225.csv : 13 lignes
+CHARGÉ livraisons/livraisons_20260225.jsonl : 226 lignes
+CHARGÉ avis/avis_20260225.jsonl : 24 lignes
+CHARGÉ nps/nps_20260225.csv : 17 lignes
+CHARGÉ ventes/ventes_20260226.csv : 208 lignes
+CHARGÉ retours/retours_20260226.csv : 15 lignes
+CHARGÉ livraisons/livraisons_20260226.jsonl : 230 lignes
+CHARGÉ avis/avis_20260226.jsonl : 25 lignes
+CHARGÉ nps/nps_20260226.csv : 22 lignes
+CHARGÉ ventes/ventes_20260227.csv : 199 lignes
+CHARGÉ retours/retours_20260227.csv : 14 lignes
+CHARGÉ livraisons/livraisons_20260227.jsonl : 212 lignes
+CHARGÉ avis/avis_20260227.jsonl : 35 lignes
+CHARGÉ nps/nps_20260227.csv : 14 lignes
+CHARGÉ ventes/ventes_20260228.csv : 168 lignes
+CHARGÉ retours/retours_20260228.csv : 19 lignes
+CHARGÉ livraisons/livraisons_20260228.jsonl : 206 lignes
+CHARGÉ avis/avis_20260228.jsonl : 23 lignes
+CHARGÉ nps/nps_20260228.csv : 19 lignes
+
+310 fichiers traités, 1 bloqué(s): ['tickets_20260114.csv']
