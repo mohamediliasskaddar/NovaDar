@@ -94,6 +94,14 @@ def run(jour=None):
         return refuser(id_execution, "preparer_construction a échoué")
     if not etape("dbt run (schémas _build)", lambda: dbt(["run"])):
         return refuser(id_execution, "échec de dbt run")
+    if os.path.exists("ml/model.pkl"):  # lot 6 : thèmes du classifieur dans le build, avant tests/publication
+        def scorer_build():
+            r = subprocess.run([sys.executable, "ml/scorer.py", "--schema-or", "or_build",
+                                "--schema-argent", "argent_build"], capture_output=True, text=True)
+            print((r.stdout + r.stderr).strip()[-500:])
+            return r.returncode == 0
+        if not etape("scoring des verbatims (lot 6)", scorer_build):
+            return refuser(id_execution, "échec du scoring des verbatims")
     if not etape("dbt test", lambda: dbt(["test"])):
         return refuser(id_execution, "échec de dbt test")
     return etape("publier (bascule atomique)", lambda: publier(id_execution, jour))

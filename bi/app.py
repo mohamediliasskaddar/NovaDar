@@ -80,8 +80,12 @@ if page.startswith("Stratégique"):
     with cols[2]:
         carte("KPI-08", a25.cout_rembourse_par_100u, a25.cout_rembourse_par_100u - a24.cout_rembourse_par_100u, " DH", 7500)
     with cols[3]:
-        st.metric("KPI-06 Part avis négatifs « panne »", "provisoire (lot 6)",
-                  help="Thèmes issus des annotations qualité avant le classifieur du lot 6.")
+        kpi06 = charger(
+            "select round(sum(avis_negatifs_panne_ponderes) * 100 / nullif(sum(avis_negatifs_ponderes),0),1) as pct "
+            "from semantique.v_kpi_alertes_panne "
+            "where semaine > (select max(semaine) - interval '4 weeks' from semantique.v_kpi_alertes_panne)")
+        v06 = float(kpi06.iloc[0]["pct"]) if len(kpi06) and pd.notna(kpi06.iloc[0]["pct"]) else None
+        carte("KPI-06", v06 if v06 is not None else 0.0, None, " % (4 sem.)", 25)
 
     ret = charger(
         "select mois, categorie, sum(unites_vendues) vendues, sum(unites_retournees) retours "
@@ -142,7 +146,7 @@ elif page.startswith("Tactique"):
     themes = charger(
         "select code_theme, sum(avis_negatifs_ponderes) ponderes from semantique.v_kpi_avis_themes "
         "group by 1 order by 2 desc")
-    st.caption("Thèmes des avis négatifs : annotations qualité (provisoire avant le classifieur du lot 6).")
+    st.caption("Thèmes des avis négatifs : classifieur de thèmes (lot 6), pondérés par le pont.")
     st.plotly_chart(
         px.bar(themes, x="ponderes", y="code_theme", orientation="h",
                title="Avis négatifs pondérés par thème (table de pont)"),
@@ -162,7 +166,7 @@ elif page.startswith("Opérationnel"):
     alertes = charger(
         "select semaine, sku, libelle, round(pct_panne_4sem_glissantes::numeric,1) as pct_panne_4sem "
         "from semantique.v_kpi_alertes_panne order by pct_panne_4sem desc nulls last limit 10")
-    st.subheader("Alertes produits — avis négatifs « panne » (4 sem. glissantes, provisoire lot 6)")
+    st.subheader("Alertes produits — avis négatifs « panne » (4 sem. glissantes, classifieur lot 6)")
     st.dataframe(alertes, use_container_width=True)
 
     recents = charger(

@@ -1,93 +1,93 @@
-2026-12-31 16:54:17.705 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-31 16:54:23.838 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:16.413 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-31 17:09:22.658 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:24.027 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:22.867 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:24.130 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:22.981 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:24.169 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:23.023 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:24.174 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-31 16:54:24.379 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:23.029 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-31 17:09:23.305 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:24.415 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:23.347 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:24.727 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:23.697 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:25.044 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:24.104 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:26.772 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:25.930 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:26.820 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:26.075 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:26.823 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-31 16:54:27.040 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:26.078 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-31 17:09:26.357 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:27.078 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:26.401 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:27.204 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:26.538 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:27.229 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:26.608 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:27.263 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:26.647 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:27.265 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-31 16:54:27.478 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:26.651 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-31 17:09:26.934 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-31 16:54:27.515 Please replace `use_container_width` with `width`.
+2026-12-31 17:09:26.975 Please replace `use_container_width` with `width`.
 
 `use_container_width` will be removed after 2025-12-31.
 
 For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-[Stratégique (DG)] OK — métriques: ['6.77 %', '36.55', '3.67', '90.06 %', '37.18 h', '9.42', '8,804.04 DH', 'provisoire (lot 6)']
+[Stratégique (DG)] OK — métriques: ['6.77 %', '36.55', '3.67', '90.06 %', '37.18 h', '9.42', '8,804.04 DH', '22.70 % (4 sem.)']
 [Tactique (Expérience client / Logistique)] OK — métriques: []
 [Opérationnel (Service client / Magasins)] OK — métriques: []
 [Fiches KPI] OK — métriques: []

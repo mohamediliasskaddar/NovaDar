@@ -33,6 +33,8 @@ data/
 dbt_packages/
 mlruns/
 ml/mlflow.db
+ml/mlruns/
+*.pkl
 *.egg-info/
 dist/
 build/

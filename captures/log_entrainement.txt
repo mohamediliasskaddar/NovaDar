@@ -1,0 +1,15 @@
+2026/12/31 16:59:30 INFO mlflow.tracking.fluent: Experiment with name 'novadar_themes' does not exist. Creating a new experiment.
+Theme             Test  F1 ref F1 retenue  Seuil
+QUAL_PANNE          28    0.91       0.91   0.70
+QUAL_FINITION       37    0.93       0.93   0.50
+CONF_DESC           37    0.96       0.96   0.65
+LIV_RETARD          40    0.90       0.94   0.70
+LIV_ETAT            20    0.70       0.79   0.80
+SAV_REPONSE         40    0.94       0.95   0.65
+SAV_REMB            13    0.42       0.88   0.85
+PRIX               100    0.97       0.97   0.25
+POS_GENERAL        373    0.98       0.98   0.30
+F1 macro                   0.86       0.92
+F1 macro polarité (texte seul) : 0.52
+Erreurs d'annotation probables (train) : 17 (captures/annot_errors.csv)
+MLflow : run journalisé (file:ml/mlruns)

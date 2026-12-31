@@ -1,0 +1,18 @@
+id_avis,annote,predite,proba_predite,texte
+AV108984,POS_GENERAL,CONF_DESC,0.992,La couleur ne correspond pas du tout à la photo.
+AV112416,PRIX,POS_GENERAL,0.918,Bon accueil en magasin et conseils utiles.
+AV100856,PRIX,POS_GENERAL,0.939,Livraison rapide et produit de qualité.
+AV108743,LIV_RETARD,POS_GENERAL,0.941,Très bon produit pour le prix.
+AV122316,SAV_REPONSE,POS_GENERAL,0.945,Très satisfait de mon achat.
+AV103367,PRIX,POS_GENERAL,0.945,Très satisfait de mon achat.
+AV118049,QUAL_FINITION,POS_GENERAL,0.904,"Excellent produit, utilisation quotidienne sans souci."
+AV113245,POS_GENERAL,PRIX,0.997,Bon rapport qualité-prix.
+AV121392,SAV_REPONSE,POS_GENERAL,0.941,Très bon produit pour le prix.
+AV101910,PRIX,POS_GENERAL,0.939,Livraison rapide et produit de qualité.
+AV122098,LIV_RETARD,POS_GENERAL,0.939,Livraison rapide et produit de qualité.
+AV102359,LIV_RETARD,POS_GENERAL,0.934,"Produit conforme, je recommande."
+AV102224,PRIX,POS_GENERAL,0.945,Très satisfait de mon achat.
+AV102792,POS_GENERAL,QUAL_PANNE,0.975,Le produit est tombé en panne très vite. J'ai demandé un retour.
+AV102274,CONF_DESC,POS_GENERAL,0.904,"Excellent produit, utilisation quotidienne sans souci."
+AV116709,PRIX,POS_GENERAL,0.934,"Produit conforme, je recommande."
+AV109179,QUAL_FINITION,POS_GENERAL,0.946,"Commande reçue en 2 jours, parfait."

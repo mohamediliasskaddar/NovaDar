@@ -1,6 +1,5 @@
 -- Sémantique (KPI-06, avancé) : part des avis négatifs « panne » par produit et semaine glissante 4 sem.
--- Au lot 5, le pont ne contient que les annotations qualité (pré-2025) : indicateur provisoire,
--- il sera alimenté par le classifieur du lot 6 sur tous les avis (même définition).
+-- Alimenté par le classifieur du lot 6 sur tous les avis (même définition qu'au lot 5).
 with hebdo as (
     select
         date_trunc('week', a.date_avis)::date as semaine,

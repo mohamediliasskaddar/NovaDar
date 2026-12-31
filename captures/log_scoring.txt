@@ -1,0 +1,1 @@
+Scoring v1-tfidf-mc-seuils-calibres : 73696 verbatims lus, 82594 lignes thème écrites ({'avis': 38814, 'ticket': 21588, 'nps': 22192}) dans or.fait_theme_verbatim

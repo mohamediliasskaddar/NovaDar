@@ -1,0 +1,56 @@
+{
+  "version": "v1-tfidf-mc-seuils-calibres",
+  "n_train": 2400,
+  "n_test": 600,
+  "f1_macro_reference": 0.856,
+  "f1_macro_retenue": 0.923,
+  "f1_polarite_texte_seul": 0.522,
+  "erreurs_annotation_probables": 17,
+  "par_theme": {
+    "QUAL_PANNE": {
+      "f1_reference": 0.909,
+      "f1_retenue": 0.909,
+      "seuil": 0.7
+    },
+    "QUAL_FINITION": {
+      "f1_reference": 0.93,
+      "f1_retenue": 0.93,
+      "seuil": 0.5
+    },
+    "CONF_DESC": {
+      "f1_reference": 0.959,
+      "f1_retenue": 0.959,
+      "seuil": 0.65
+    },
+    "LIV_RETARD": {
+      "f1_reference": 0.905,
+      "f1_retenue": 0.938,
+      "seuil": 0.7
+    },
+    "LIV_ETAT": {
+      "f1_reference": 0.696,
+      "f1_retenue": 0.788,
+      "seuil": 0.8
+    },
+    "SAV_REPONSE": {
+      "f1_reference": 0.938,
+      "f1_retenue": 0.95,
+      "seuil": 0.65
+    },
+    "SAV_REMB": {
+      "f1_reference": 0.421,
+      "f1_retenue": 0.88,
+      "seuil": 0.85
+    },
+    "PRIX": {
+      "f1_reference": 0.97,
+      "f1_retenue": 0.97,
+      "seuil": 0.25
+    },
+    "POS_GENERAL": {
+      "f1_reference": 0.98,
+      "f1_retenue": 0.98,
+      "seuil": 0.3
+    }
+  }
+}
