@@ -1,0 +1,342 @@
+
+===== a01_rollup_retour_categorie.sql
+-- A01 (ROLLUP) — Taux de retour par année et catégorie, rattache a la date de vente.
+-- Attendu : 2024 = 5,2 % (92 166 u.), 2025 = 6,8 % (102 195 u.), petit electromenager 4,6 % -> 8,6 %.
+annee | categorie | unites_vendues | unites_retournees | taux_retour_pct
+2022 | Maison et décoration | 16897 | 1338 | 7.92
+2022 | Téléphonie | 13399 | 771 | 5.75
+2022 | Toutes categories | 72624 | 3915 | 5.39
+2022 | Informatique | 8017 | 416 | 5.19
+2022 | Petit électroménager | 24409 | 1129 | 4.63
+2022 | Gros électroménager | 9902 | 261 | 2.64
+2023 | Maison et décoration | 19459 | 1453 | 7.47
+2023 | Toutes categories | 83042 | 4312 | 5.19
+2023 | Téléphonie | 15450 | 773 | 5.00
+2023 | Informatique | 9199 | 452 | 4.91
+2023 | Petit électroménager | 27593 | 1318 | 4.78
+2023 | Gros électroménager | 11341 | 316 | 2.79
+2024 | Maison et décoration | 21741 | 1588 | 7.30
+2024 | Informatique | 10095 | 549 | 5.44
+2024 | Téléphonie | 17017 | 926 | 5.44
+2024 | Toutes categories | 92166 | 4828 | 5.24
+2024 | Petit électroménager | 30635 | 1422 | 4.64
+2024 | Gros électroménager | 12678 | 343 | 2.71
+2025 | Petit électroménager | 34473 | 2970 | 8.62
+2025 | Maison et décoration | 23691 | 1815 | 7.66
+2025 | Toutes categories | 102195 | 6915 | 6.77
+2025 | Téléphonie | 18806 | 1039 | 5.52
+2025 | Informatique | 11237 | 614 | 5.46
+2025 | Gros électroménager | 13988 | 477 | 3.41
+2026 | Petit électroménager | 5129 | 370 | 7.21
+2026 | Maison et décoration | 3584 | 216 | 6.03
+2026 | Toutes categories | 15201 | 822 | 5.41
+2026 | Informatique | 1655 | 72 | 4.35
+2026 | Téléphonie | 2742 | 114 | 4.16
+2026 | Gros électroménager | 2091 | 50 | 2.39
+ | Toutes categories | 365228 | 20792 | 5.69
+
+===== a02_rang_produits_retour.sql
+-- A02 (RANK / drill-down produits) — Produits >= 200 unites vendues en 2025, classes par taux de retour.
+-- Attendu en tete : Blender Vitalis 800 Pro (~21,4 %), Blender Vitalis 600 (~21,3 %), Hachoir Vitalis 300 (~11,2 %).
+rang | sku | libelle | categorie | vendues | taux_retour_pct | taux_defaut_pct
+1 | PEM-BLD-800 | Blender Vitalis 800 Pro | Petit électroménager | 4200 | 21.4 | 18.5
+2 | PEM-BLD-600 | Blender Vitalis 600 | Petit électroménager | 2628 | 21.3 | 17.8
+3 | PEM-HAC-300 | Hachoir Vitalis 300 | Petit électroménager | 2459 | 11.2 | 7.8
+4 | MAI-LDX-209 | Linge de maison Lumen Plus8 | Maison et décoration | 386 | 10.9 | 2.8
+5 | MAI-RX-213 | Rangement Tazra Max6 | Maison et décoration | 1626 | 9.0 | 3.1
+6 | MAI-LDX-206 | Linge de maison Vitalis Max2 | Maison et décoration | 938 | 8.8 | 2.8
+7 | MAI-RX-214 | Rangement Kyra Pro6 | Maison et décoration | 442 | 8.8 | 3.4
+8 | MAI-LDX-205 | Linge de maison Lumen Eco4 | Maison et décoration | 1542 | 8.6 | 1.9
+9 | MAI-LX-201 | Luminaire Tazra Max6 | Maison et décoration | 604 | 8.4 | 2.8
+10 | MAI-LX-202 | Luminaire Kyra S3 | Maison et décoration | 1560 | 8.4 | 2.6
+
+===== a03_dice_fournisseur_scd2.sql
+-- A03 (DICE sur la version SCD2 du fournisseur) — taux de retour 2025 par fournisseur versionne.
+-- Attendu : F07 = 20,9 % (1 670 / 7 993), autres fournisseurs ~5-6 %.
+code_fournisseur | unites_vendues | unites_retournees | taux_retour_pct
+F07 | 7993 | 1670 | 20.9
+F03 | 22126 | 1324 | 6.0
+F05 | 12214 | 696 | 5.7
+F06 | 13636 | 759 | 5.6
+F04 | 14567 | 788 | 5.4
+F02 | 22665 | 1226 | 5.4
+F01 | 8994 | 452 | 5.0
+
+===== a04_pivot_motif_mois.sql
+-- A04 (PIVOT motif x mois) — petit electromenager 2025, unites retourneees par motif de retour.
+-- Attendu : le motif DEF (defectueux) quadruple en mars 2025 (32 en janv. -> 157 en mars).
+mois | def_defectueux | ret_retractation | autres_motifs | total
+1 | 32 | 44 | 36 | 112
+2 | 40 | 44 | 34 | 118
+3 | 157 | 63 | 30 | 250
+4 | 173 | 48 | 38 | 259
+5 | 152 | 56 | 33 | 241
+6 | 150 | 53 | 41 | 244
+7 | 165 | 57 | 58 | 280
+8 | 188 | 64 | 42 | 294
+9 | 144 | 40 | 41 | 225
+10 | 174 | 49 | 36 | 259
+11 | 221 | 75 | 68 | 364
+12 | 201 | 65 | 58 | 324
+
+===== a05_drill_through_vitalis_f07.sql
+-- A05 (DRILL-THROUGH) — de l'agregat aux lignes : retours DEF de la gamme Vitalis sous F07.
+-- Attendu : 1 603 unites retournees pour defaut ; population non retournee F07 = 7 489 unites.
+unites_defaut_vitalis_f07 | lignes_retour
+1603 | 1859
+unites_vendues_non_retournees_f07
+7489
+id_retour | id_commande | sku | date_vente | date_retour | region | montant_rembourse
+RT711960 | CMD250170712 | PEM-HAC-300 | 2025-03-01 | 2025-03-04 | Inconnu | 369.0
+RT711967 | CMD250170756 | PEM-BLD-600 | 2025-03-01 | 2025-03-04 | Centre | 667.0
+RT711973 | CMD250170803 | PEM-BLD-600 | 2025-03-01 | 2025-03-08 | Inconnu | 667.0
+RT712005 | CMD250171178 | PEM-BLD-600 | 2025-03-03 | 2025-03-09 | Centre | 667.0
+RT712089 | CMD250172030 | PEM-HAC-300 | 2025-03-08 | 2025-03-11 | Centre | 410.0
+
+===== a06_drill_across_livraison.sql
+-- A06 (DRILL-ACROSS livraison x satisfaction) — S2 2025 par transporteur.
+-- Criteres alignes sur les reperes : semestre de la DATE DE COMMANDE, commandes livrees.
+-- Attendu : SahelLog 70,9 % a temps (5150 colis), 4,7 % endommages ; RapidColis 94,7 % / 0,9 % ; AtlasExpress 90,7 % / 1,2 %.
+transporteur | colis_livres | pct_a_temps | pct_endommages | reponses | nps_des_commandes_livrees
+SahelLog | 5150 | 70.9 | 4.7 | 718 | 10.2
+AtlasExpress | 8494 | 90.7 | 1.2 | 1138 | 34.7
+RapidColis | 9964 | 94.7 | 0.9 | 1417 | 37.5
+
+===== a07_nps_region.sql
+-- A07 — NPS par region livree, 2024 vs 2025 (composantes additives, jamais la moyenne des moyennes).
+region | annee | reponses | nps
+Centre | 2024 | 2483 | 38.5
+Centre | 2025 | 2760 | 37.4
+Fès-Meknès | 2024 | 690 | 38.7
+Fès-Meknès | 2025 | 783 | 34.2
+Magasin (sans ville de livraison) | 2024 | 2936 | 45.1
+Magasin (sans ville de livraison) | 2025 | 3178 | 43.0
+Nord | 2024 | 781 | 38.4
+Nord | 2025 | 810 | 37.3
+Oriental | 2024 | 275 | 35.3
+Oriental | 2025 | 257 | 31.1
+Sud | 2024 | 1160 | 32.6
+Sud | 2025 | 1308 | 21.2
+
+===== a08_evolution_lag_categorie.sql
+-- A08 (LAG) — Evolution mensuelle du taux de retour par categorie, ecart vs mois precedent.
+-- Attendu : petit electromenager ~4,1 % en janv. 2025 -> ~9,0 % en mars 2025.
+mois | categorie | taux_retour_pct | taux_mois_precedent | variation_pts
+2025-01-01 | Gros électroménager | 3.48 |  | 
+2025-02-01 | Gros électroménager | 2.54 | 3.48 | -0.94
+2025-03-01 | Gros électroménager | 2.69 | 2.54 | 0.16
+2025-04-01 | Gros électroménager | 2.33 | 2.69 | -0.36
+2025-05-01 | Gros électroménager | 2.90 | 2.33 | 0.57
+2025-06-01 | Gros électroménager | 3.67 | 2.90 | 0.77
+2025-07-01 | Gros électroménager | 4.16 | 3.67 | 0.49
+2025-08-01 | Gros électroménager | 4.41 | 4.16 | 0.25
+2025-09-01 | Gros électroménager | 3.07 | 4.41 | -1.34
+2025-10-01 | Gros électroménager | 3.85 | 3.07 | 0.79
+2025-11-01 | Gros électroménager | 3.69 | 3.85 | -0.17
+2025-12-01 | Gros électroménager | 3.58 | 3.69 | -0.10
+2025-01-01 | Informatique | 6.41 |  | 
+2025-02-01 | Informatique | 4.70 | 6.41 | -1.71
+2025-03-01 | Informatique | 6.60 | 4.70 | 1.89
+2025-04-01 | Informatique | 4.75 | 6.60 | -1.85
+2025-05-01 | Informatique | 4.98 | 4.75 | 0.23
+2025-06-01 | Informatique | 4.57 | 4.98 | -0.41
+2025-07-01 | Informatique | 5.60 | 4.57 | 1.02
+2025-08-01 | Informatique | 5.39 | 5.60 | -0.20
+2025-09-01 | Informatique | 5.75 | 5.39 | 0.35
+2025-10-01 | Informatique | 6.48 | 5.75 | 0.73
+2025-11-01 | Informatique | 5.38 | 6.48 | -1.10
+2025-12-01 | Informatique | 4.89 | 5.38 | -0.49
+2025-01-01 | Maison et décoration | 6.35 |  | 
+2025-02-01 | Maison et décoration | 7.20 | 6.35 | 0.85
+2025-03-01 | Maison et décoration | 8.11 | 7.20 | 0.90
+2025-04-01 | Maison et décoration | 7.26 | 8.11 | -0.85
+2025-05-01 | Maison et décoration | 7.57 | 7.26 | 0.32
+2025-06-01 | Maison et décoration | 7.14 | 7.57 | -0.44
+2025-07-01 | Maison et décoration | 7.42 | 7.14 | 0.28
+2025-08-01 | Maison et décoration | 8.88 | 7.42 | 1.46
+2025-09-01 | Maison et décoration | 8.46 | 8.88 | -0.42
+2025-10-01 | Maison et décoration | 7.58 | 8.46 | -0.88
+2025-11-01 | Maison et décoration | 7.97 | 7.58 | 0.39
+2025-12-01 | Maison et décoration | 7.63 | 7.97 | -0.34
+2025-01-01 | Petit électroménager | 4.12 |  | 
+2025-02-01 | Petit électroménager | 5.35 | 4.12 | 1.23
+2025-03-01 | Petit électroménager | 9.01 | 5.35 | 3.66
+2025-04-01 | Petit électroménager | 9.59 | 9.01 | 0.58
+2025-05-01 | Petit électroménager | 9.00 | 9.59 | -0.59
+2025-06-01 | Petit électroménager | 9.49 | 9.00 | 0.49
+2025-07-01 | Petit électroménager | 9.18 | 9.49 | -0.30
+2025-08-01 | Petit électroménager | 9.47 | 9.18 | 0.29
+2025-09-01 | Petit électroménager | 8.80 | 9.47 | -0.68
+2025-10-01 | Petit électroménager | 9.50 | 8.80 | 0.70
+2025-11-01 | Petit électroménager | 9.15 | 9.50 | -0.35
+2025-12-01 | Petit électroménager | 9.52 | 9.15 | 0.38
+2025-01-01 | Téléphonie | 5.83 |  | 
+2025-02-01 | Téléphonie | 5.67 | 5.83 | -0.15
+2025-03-01 | Téléphonie | 6.75 | 5.67 | 1.08
+2025-04-01 | Téléphonie | 5.84 | 6.75 | -0.91
+2025-05-01 | Téléphonie | 5.74 | 5.84 | -0.10
+2025-06-01 | Téléphonie | 4.94 | 5.74 | -0.80
+2025-07-01 | Téléphonie | 5.02 | 4.94 | 0.08
+2025-08-01 | Téléphonie | 5.36 | 5.02 | 0.34
+2025-09-01 | Téléphonie | 4.36 | 5.36 | -1.00
+2025-10-01 | Téléphonie | 5.67 | 4.36 | 1.31
+2025-11-01 | Téléphonie | 5.93 | 5.67 | 0.25
+2025-12-01 | Téléphonie | 5.13 | 5.93 | -0.80
+
+===== a09_grouping_sets_themes.sql
+-- A09 (GROUPING SETS + table de pont) — Avis negatifs repartis par theme (poids du pont pondéré),
+-- par categorie et croises. Au lot 3/4, le pont ne contient que les avis annotés par l'équipe
+-- qualité (échantillon pré-2025) ; la même requête sur 2025 donnera les thèmes du classifieur au lot 6.
+theme | categorie | avis_negatifs_ponderes | lignes_verbatims_themes
+CONF_DESC | Gros électroménager | 9.5 | 10
+CONF_DESC | Informatique | 11.0 | 11
+CONF_DESC | Maison et décoration | 15.5 | 16
+CONF_DESC | Petit électroménager | 23.5 | 24
+CONF_DESC | Téléphonie | 17.0 | 18
+CONF_DESC | Toutes categories | 76.5 | 79
+LIV_ETAT | Gros électroménager | 4.3 | 5
+LIV_ETAT | Informatique | 2.8 | 4
+LIV_ETAT | Maison et décoration | 6.5 | 9
+LIV_ETAT | Petit électroménager | 6.7 | 9
+LIV_ETAT | Téléphonie | 6.5 | 7
+LIV_ETAT | Toutes categories | 26.7 | 34
+LIV_RETARD | Gros électroménager | 10.8 | 13
+LIV_RETARD | Informatique | 10.0 | 10
+LIV_RETARD | Maison et décoration | 20.3 | 26
+LIV_RETARD | Petit électroménager | 26.7 | 35
+LIV_RETARD | Téléphonie | 16.2 | 19
+LIV_RETARD | Toutes categories | 83.9 | 103
+POS_GENERAL | Petit électroménager | 1.0 | 1
+POS_GENERAL | Téléphonie | 1.0 | 1
+POS_GENERAL | Toutes categories | 2.0 | 2
+QUAL_FINITION | Gros électroménager | 11.5 | 12
+QUAL_FINITION | Informatique | 6.8 | 8
+QUAL_FINITION | Maison et décoration | 24.5 | 25
+QUAL_FINITION | Petit électroménager | 28.5 | 29
+QUAL_FINITION | Téléphonie | 13.5 | 14
+QUAL_FINITION | Toutes categories | 84.8 | 88
+QUAL_PANNE | Gros électroménager | 9.3 | 11
+QUAL_PANNE | Informatique | 12.0 | 14
+QUAL_PANNE | Maison et décoration | 30.8 | 39
+QUAL_PANNE | Petit électroménager | 23.0 | 27
+QUAL_PANNE | Téléphonie | 19.2 | 22
+QUAL_PANNE | Toutes categories | 94.2 | 113
+SAV_REMB | Gros électroménager | 2.0 | 4
+SAV_REMB | Informatique | 1.5 | 3
+SAV_REMB | Maison et décoration | 6.5 | 12
+SAV_REMB | Petit électroménager | 5.0 | 9
+SAV_REMB | Téléphonie | 2.8 | 6
+SAV_REMB | Toutes categories | 17.8 | 34
+SAV_REPONSE | Gros électroménager | 10.8 | 12
+SAV_REPONSE | Informatique | 8.8 | 11
+SAV_REPONSE | Maison et décoration | 22.8 | 30
+SAV_REPONSE | Petit électroménager | 29.7 | 36
+SAV_REPONSE | Téléphonie | 14.8 | 16
+SAV_REPONSE | Toutes categories | 86.9 | 105
+TOTAL | Gros électroménager | 58.0 | 67
+TOTAL | Informatique | 53.0 | 61
+TOTAL | Maison et décoration | 127.0 | 157
+TOTAL | Petit électroménager | 144.0 | 170
+TOTAL | Téléphonie | 91.0 | 103
+TOTAL | Toutes categories | 473.0 | 558
+
+===== a10_cube_ventes.sql
+-- A10 (CUBE) — Ventes par categorie x canal x annee (tous les niveaux d'agregation).
+categorie | canal | annee | unites_vendues | unites_retournees | montant_net_dh
+Gros électroménager | appli | TOUTES | 7836 | 247 | 40613495
+Gros électroménager | magasin | TOUTES | 18787 | 477 | 96404119
+Gros électroménager | TOUS | TOUTES | 50000 | 1447 | 257324787
+Gros électroménager | web | TOUTES | 23377 | 723 | 120307172
+Informatique | appli | TOUTES | 6252 | 358 | 22291211
+Informatique | magasin | TOUTES | 15158 | 722 | 53809291
+Informatique | TOUS | TOUTES | 40203 | 2103 | 143243946
+Informatique | web | TOUTES | 18793 | 1023 | 67143443
+Maison et décoration | appli | TOUTES | 13080 | 1028 | 5547490
+Maison et décoration | magasin | TOUTES | 32771 | 2280 | 13692722
+Maison et décoration | TOUS | TOUTES | 85372 | 6410 | 35770745
+Maison et décoration | web | TOUTES | 39521 | 3102 | 16530534
+Petit électroménager | appli | TOUTES | 19384 | 1212 | 16726933
+Petit électroménager | magasin | TOUTES | 46078 | 2425 | 38951217
+Petit électroménager | TOUS | TOUTES | 122239 | 7209 | 103721904
+Petit électroménager | web | TOUTES | 56777 | 3572 | 48043755
+Téléphonie | appli | TOUTES | 10548 | 571 | 7902062
+Téléphonie | magasin | TOUTES | 25619 | 1245 | 18632212
+Téléphonie | TOUS | TOUTES | 67414 | 3623 | 49579017
+Téléphonie | web | TOUTES | 31247 | 1807 | 23044743
+TOUTES | appli | TOUTES | 57100 | 3416 | 93081191
+TOUTES | magasin | TOUTES | 138413 | 7149 | 221489561
+TOUTES | TOUS | TOUTES | 365228 | 20792 | 589640399
+TOUTES | web | TOUTES | 169715 | 10227 | 275069646
+Petit électroménager | TOUS | 2026 | 5129 | 370 | 4712269
+TOUTES | magasin | 2026 | 5423 | 267 | 9316480
+TOUTES | TOUS | 2026 | 15201 | 822 | 26478308
+TOUTES | web | 2026 | 6871 | 410 | 12020800
+Gros électroménager | TOUS | 2025 | 13988 | 477 | 74707774
+Gros électroménager | web | 2025 | 6384 | 227 | 34105733
+Informatique | TOUS | 2025 | 11237 | 614 | 41858842
+Informatique | web | 2025 | 5066 | 296 | 19102006
+Maison et décoration | magasin | 2025 | 8412 | 600 | 3699026
+Maison et décoration | TOUS | 2025 | 23691 | 1815 | 10354135
+Maison et décoration | web | 2025 | 10743 | 842 | 4680220
+Petit électroménager | appli | 2025 | 6946 | 612 | 6126544
+Petit électroménager | magasin | 2025 | 12035 | 955 | 10582462
+Petit électroménager | TOUS | 2025 | 34473 | 2970 | 30278088
+Petit électroménager | web | 2025 | 15492 | 1403 | 13569083
+Téléphonie | magasin | 2025 | 6571 | 340 | 4940374
+
+===== a11_tickets_100_commandes.sql
+-- A11 (indicateur avance KPI-07) — Tickets pour 100 commandes par mois (2025) et LAG.
+-- Attendu : 8,4 en 2024 -> 9,4 en 2025 (annuel).
+m | tickets | commandes | tickets_pour_100_cmd | mois_precedent
+2025-01-01 | 470 | 5241 | 8.97 | 
+2025-02-01 | 360 | 4147 | 8.68 | 8.97
+2025-03-01 | 448 | 5233 | 8.56 | 8.68
+2025-04-01 | 456 | 5024 | 9.08 | 8.56
+2025-05-01 | 489 | 5253 | 9.31 | 9.08
+2025-06-01 | 472 | 5042 | 9.36 | 9.31
+2025-07-01 | 552 | 5754 | 9.59 | 9.36
+2025-08-01 | 539 | 5951 | 9.06 | 9.59
+2025-09-01 | 539 | 5039 | 10.70 | 9.06
+2025-10-01 | 521 | 5296 | 9.84 | 10.70
+2025-11-01 | 620 | 7638 | 8.12 | 9.84
+2025-12-01 | 763 | 6522 | 11.70 | 8.12
+
+===== a12_note_avis_source.sql
+-- A12 — Note moyenne des avis par categorie et source (conversion /10 -> /5 faite en argent).
+-- Attendu 2025 : ensemble 3,67 ; petit electromenager 3,56. EchoAvis n'arrive qu'en fev. 2026.
+categorie | source | annee | nb_avis | note_moyenne_sur_5 | pct_avis_negatifs
+Gros électroménager | echoavis | 2026 | 100 | 3.61 | 18.0
+Gros électroménager | site | 2026 | 168 | 3.71 | 16.7
+Informatique | echoavis | 2026 | 60 | 3.62 | 18.3
+Informatique | site | 2026 | 123 | 3.67 | 20.3
+Maison et décoration | echoavis | 2026 | 133 | 3.56 | 22.6
+Maison et décoration | site | 2026 | 228 | 3.57 | 21.1
+Petit électroménager | echoavis | 2026 | 218 | 3.69 | 19.3
+Petit électroménager | site | 2026 | 421 | 3.42 | 26.1
+Téléphonie | echoavis | 2026 | 82 | 3.72 | 20.7
+Téléphonie | site | 2026 | 173 | 3.76 | 13.3
+Gros électroménager | site | 2025 | 1561 | 3.81 | 14.6
+Informatique | site | 2025 | 1163 | 3.73 | 17.7
+Maison et décoration | site | 2025 | 1957 | 3.65 | 18.8
+Petit électroménager | site | 2025 | 3580 | 3.56 | 22.6
+Téléphonie | site | 2025 | 1509 | 3.74 | 15.7
+Gros électroménager | site | 2024 | 1359 | 3.86 | 13.0
+Informatique | site | 2024 | 1049 | 3.70 | 18.3
+Maison et décoration | site | 2024 | 1822 | 3.75 | 16.4
+Petit électroménager | site | 2024 | 2805 | 3.78 | 15.9
+Téléphonie | site | 2024 | 1447 | 3.80 | 15.1
+
+===== a13_decomposition_ecart.sql
+-- A13 (decomposition d'ecart) — Hausse des unites retournees 2024 -> 2025 : effet volume vs effet taux.
+-- Attendu : total +2 087 ; volume +516 ; taux Vitalis +1 280 (~61 %) ; taux autres +291.
+groupe | retours_2024 | retours_2025 | effet_volume | effet_taux | residu
+Autres produits | 4429 | 5182 | 470.6 | 282.4 | 0.0
+Gamme Vitalis | 399 | 1733 | 53.9 | 1280.1 | 0.0
+TOTAL | 4828 | 6915 | 525.35655230779246144557 | 1562.49884637448682680232 | 
+
+===== a14_nps_commandes_vitalis_f07.sql
+-- A14 (drill-across NPS x ventes) — NPS 2025 des commandes contenant un produit Vitalis F07 vs autres.
+-- Attendu : 17,5 (commandes Vitalis F07) contre 38,7 (autres).
+population | reponses | nps
+Autres commandes | 8185 | 38.7
+Commandes Vitalis F07 | 911 | 17.5
