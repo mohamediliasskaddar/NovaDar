@@ -12,6 +12,8 @@ conversationnel (LLM cloud gratuit → Ollama local en repli).
 ```bash
 cp .env.example .env        # remplir GROQ_API_KEY / NVIDIA_API_KEY si disponibles
 docker compose up -d        # Postgres 16 + pgvector (lot 0)
+docker compose --profile lot8 up -d --build   # API classifieur (8001), Streamlit BI+assistant (8501), Airflow (8080)
+./reconstruire.sh           # reconstruction complète depuis une base vide (~8 min, vérifié)
 
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt

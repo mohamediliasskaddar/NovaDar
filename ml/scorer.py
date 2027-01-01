@@ -18,7 +18,15 @@ import numpy as np  # noqa: E402
 import psycopg2  # noqa: E402
 from ingestion.extraire import DSN  # noqa: E402
 
-ART = joblib.load(os.environ.get("NOVADAR_MODEL", "ml/model.pkl"))
+def _chemin_modele():
+    p = os.environ.get("NOVADAR_MODEL", "ml/model.pkl")
+    if os.path.isabs(p) or os.path.exists(p):
+        return p
+    racine = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    return os.path.join(racine, p)
+
+
+ART = joblib.load(_chemin_modele())
 PIPE, THEMES, SEUILS, VERSION = ART["pipeline"], ART["themes"], ART["seuils"], ART["version"]
 
 

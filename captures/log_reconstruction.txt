@@ -1,0 +1,104 @@
+== 0. Postgres (Docker) puis base vide ==
+ Container novadar-postgres Running 
+NOTICE:  drop cascades to 18 other objects
+DETAIL:  drop cascades to table raw.ventes
+drop cascades to table raw.retours
+drop cascades to table raw.livraisons
+drop cascades to table raw.avis
+drop cascades to table raw.avis_annotes
+drop cascades to table raw.nps
+drop cascades to table raw.tickets
+drop cascades to table raw.clients
+drop cascades to table raw.segments_fidelite
+drop cascades to table raw.ref_catalogue_actions
+drop cascades to view semantique.v_catalogue_actions
+drop cascades to table raw.ref_correspondance_codes_articles
+drop cascades to table raw.ref_fournisseurs
+drop cascades to table raw.ref_produits
+drop cascades to table raw.ref_themes
+drop cascades to table raw.ref_transporteurs
+drop cascades to table raw.ref_villes
+drop cascades to table raw.ref_motifs_retour
+NOTICE:  drop cascades to 14 other objects
+DETAIL:  drop cascades to table argent.int_client_mdm
+drop cascades to table argent.stg_avis
+drop cascades to view semantique.v_avis_negatifs_recents
+drop cascades to table argent.stg_avis_annotes
+drop cascades to table argent.stg_livraisons
+drop cascades to table argent.stg_nps
+drop cascades to table argent.stg_ref_produits
+drop cascades to table argent.stg_retours
+drop cascades to table argent.stg_tickets
+drop cascades to view semantique.v_verbatims_masques
+drop cascades to table argent.stg_ventes
+drop cascades to table argent.stg_clients
+drop cascades to table argent.stg_segments
+drop cascades to table argent.anomalies
+NOTICE:  drop cascades to 37 other objects
+DETAIL:  drop cascades to table "or".dim_motif_retour
+drop cascades to table "or".dim_date
+drop cascades to table "or".dim_source_avis
+drop cascades to table "or".dim_geo
+drop cascades to table "or".dim_transporteur
+drop cascades to table "or".dim_theme
+drop cascades to table "or".dim_produit
+drop cascades to table "or".dim_categorie_ticket
+drop cascades to table "or".dim_priorite
+drop cascades to table "or".dim_client
+drop cascades to table "or".dim_canal
+drop cascades to table "or".fait_vente
+drop cascades to table "or".fait_ticket
+drop cascades to view semantique.v_kpi_tickets
+drop cascades to table "or".fait_livraison
+drop cascades to materialized view semantique.mv_livraison_mois_transporteur
+drop cascades to view semantique.v_kpi_livraison
+drop cascades to view semantique.v_secure_livraison_centre
+drop cascades to view semantique.v_secure_livraison_fes_meknes
+drop cascades to view semantique.v_secure_livraison_nord
+drop cascades to view semantique.v_secure_livraison_oriental
+drop cascades to view semantique.v_secure_livraison_sud
+drop cascades to table "or".fait_retour
+drop cascades to materialized view semantique.mv_vente_mois_categorie
+drop cascades to view semantique.v_kpi_retours
+drop cascades to view semantique.v_taux_retour
+drop cascades to table "or".fait_reponse_nps
+drop cascades to view semantique.v_kpi_nps
+drop cascades to view semantique.v_nps
+drop cascades to table "or".fait_avis
+drop cascades to view semantique.v_kpi_avis
+drop cascades to view semantique.v_kpi_strategique
+drop cascades to view semantique.v_note_avis
+drop cascades to table "or".fait_satisfaction_produit_mois
+drop cascades to table "or".fait_theme_verbatim
+drop cascades to view semantique.v_kpi_alertes_panne
+drop cascades to view semantique.v_kpi_avis_themes
+NOTICE:  drop cascades to 2 other objects
+DETAIL:  drop cascades to view semantique.v_fiche_kpi
+drop cascades to view semantique.v_publication
+NOTICE:  drop cascades to 7 other objects
+DETAIL:  drop cascades to table audit.etl_controle
+drop cascades to table audit.etl_journal
+drop cascades to table audit.fichiers_charges
+drop cascades to table audit.alertes
+drop cascades to table audit.forcages
+drop cascades to table audit.publication
+drop cascades to table audit.journal_agent
+NOTICE:  schema "argent_build" does not exist, skipping
+NOTICE:  schema "or_build" does not exist, skipping
+NOTICE:  schema "semantique_build" does not exist, skipping
+NOTICE:  schema "argent_old" does not exist, skipping
+NOTICE:  schema "or_old" does not exist, skipping
+NOTICE:  schema "semantique_old" does not exist, skipping
+Entrepôt réinitialisé (schémas vides, bronze supprimé).
+== 0b. Jeu de données (génération seedée si absent) ==
+== 1. Ingestion historique (2022-2025) ==
+== 2. Nuits 2026 : incidents (sorties 1 attendues sur les blocages) ==
+BLOQUÉ (vide) tickets/tickets_20260114.csv
+IGNORÉ (déjà chargé) ventes/ventes_20260115.csv
+BLOQUÉ (volume) tickets/tickets_20260202.csv : 7 vs moy 18.3
+== 3. Classifieur (si absent) ==
+== 4. Publication atomique (dbt + scoring + tests) ==
+[0m18:14:23  Done. PASS=54 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=54
+[0m18:14:50  Done. PASS=26 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=26
+== 5. OLAP, dérive, évaluation 40 questions, droits, API, application BI ==
+Reconstruction terminée : entrepôt publié, 40/40 à l'évaluation, preuves dans captures/.

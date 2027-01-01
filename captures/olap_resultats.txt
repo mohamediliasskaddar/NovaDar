@@ -188,57 +188,54 @@ mois | categorie | taux_retour_pct | taux_mois_precedent | variation_pts
 -- par categorie et croises. Au lot 3/4, le pont ne contient que les avis annotés par l'équipe
 -- qualité (échantillon pré-2025) ; la même requête sur 2025 donnera les thèmes du classifieur au lot 6.
 theme | categorie | avis_negatifs_ponderes | lignes_verbatims_themes
-CONF_DESC | Gros électroménager | 9.5 | 10
-CONF_DESC | Informatique | 11.0 | 11
-CONF_DESC | Maison et décoration | 15.5 | 16
-CONF_DESC | Petit électroménager | 23.5 | 24
-CONF_DESC | Téléphonie | 17.0 | 18
-CONF_DESC | Toutes categories | 76.5 | 79
-LIV_ETAT | Gros électroménager | 4.3 | 5
-LIV_ETAT | Informatique | 2.8 | 4
-LIV_ETAT | Maison et décoration | 6.5 | 9
-LIV_ETAT | Petit électroménager | 6.7 | 9
-LIV_ETAT | Téléphonie | 6.5 | 7
-LIV_ETAT | Toutes categories | 26.7 | 34
-LIV_RETARD | Gros électroménager | 10.8 | 13
-LIV_RETARD | Informatique | 10.0 | 10
-LIV_RETARD | Maison et décoration | 20.3 | 26
-LIV_RETARD | Petit électroménager | 26.7 | 35
-LIV_RETARD | Téléphonie | 16.2 | 19
-LIV_RETARD | Toutes categories | 83.9 | 103
-POS_GENERAL | Petit électroménager | 1.0 | 1
-POS_GENERAL | Téléphonie | 1.0 | 1
-POS_GENERAL | Toutes categories | 2.0 | 2
-QUAL_FINITION | Gros électroménager | 11.5 | 12
-QUAL_FINITION | Informatique | 6.8 | 8
-QUAL_FINITION | Maison et décoration | 24.5 | 25
-QUAL_FINITION | Petit électroménager | 28.5 | 29
-QUAL_FINITION | Téléphonie | 13.5 | 14
-QUAL_FINITION | Toutes categories | 84.8 | 88
-QUAL_PANNE | Gros électroménager | 9.3 | 11
-QUAL_PANNE | Informatique | 12.0 | 14
-QUAL_PANNE | Maison et décoration | 30.8 | 39
-QUAL_PANNE | Petit électroménager | 23.0 | 27
-QUAL_PANNE | Téléphonie | 19.2 | 22
-QUAL_PANNE | Toutes categories | 94.2 | 113
-SAV_REMB | Gros électroménager | 2.0 | 4
-SAV_REMB | Informatique | 1.5 | 3
-SAV_REMB | Maison et décoration | 6.5 | 12
-SAV_REMB | Petit électroménager | 5.0 | 9
-SAV_REMB | Téléphonie | 2.8 | 6
-SAV_REMB | Toutes categories | 17.8 | 34
-SAV_REPONSE | Gros électroménager | 10.8 | 12
-SAV_REPONSE | Informatique | 8.8 | 11
-SAV_REPONSE | Maison et décoration | 22.8 | 30
-SAV_REPONSE | Petit électroménager | 29.7 | 36
-SAV_REPONSE | Téléphonie | 14.8 | 16
-SAV_REPONSE | Toutes categories | 86.9 | 105
-TOTAL | Gros électroménager | 58.0 | 67
-TOTAL | Informatique | 53.0 | 61
-TOTAL | Maison et décoration | 127.0 | 157
-TOTAL | Petit électroménager | 144.0 | 170
-TOTAL | Téléphonie | 91.0 | 103
-TOTAL | Toutes categories | 473.0 | 558
+CONF_DESC | Gros électroménager | 118.8 | 121
+CONF_DESC | Informatique | 117.5 | 121
+CONF_DESC | Maison et décoration | 225.5 | 235
+CONF_DESC | Petit électroménager | 268.5 | 275
+CONF_DESC | Téléphonie | 151.5 | 156
+CONF_DESC | Toutes categories | 881.8 | 908
+LIV_ETAT | Gros électroménager | 51.3 | 59
+LIV_ETAT | Informatique | 45.7 | 50
+LIV_ETAT | Maison et décoration | 58.8 | 74
+LIV_ETAT | Petit électroménager | 105.5 | 127
+LIV_ETAT | Téléphonie | 52.0 | 59
+LIV_ETAT | Toutes categories | 313.2 | 369
+LIV_RETARD | Gros électroménager | 184.4 | 215
+LIV_RETARD | Informatique | 159.0 | 178
+LIV_RETARD | Maison et décoration | 229.2 | 273
+LIV_RETARD | Petit électroménager | 450.2 | 531
+LIV_RETARD | Téléphonie | 209.3 | 238
+LIV_RETARD | Toutes categories | 1232.1 | 1435
+QUAL_FINITION | Gros électroménager | 114.5 | 117
+QUAL_FINITION | Informatique | 120.8 | 126
+QUAL_FINITION | Maison et décoration | 188.0 | 195
+QUAL_FINITION | Petit électroménager | 329.3 | 350
+QUAL_FINITION | Téléphonie | 117.0 | 122
+QUAL_FINITION | Toutes categories | 869.7 | 910
+QUAL_PANNE | Gros électroménager | 95.1 | 110
+QUAL_PANNE | Informatique | 145.0 | 166
+QUAL_PANNE | Maison et décoration | 347.3 | 395
+QUAL_PANNE | Petit électroménager | 604.8 | 710
+QUAL_PANNE | Téléphonie | 197.8 | 229
+QUAL_PANNE | Toutes categories | 1390.1 | 1610
+SAV_REMB | Gros électroménager | 20.7 | 42
+SAV_REMB | Informatique | 14.7 | 30
+SAV_REMB | Maison et décoration | 37.8 | 77
+SAV_REMB | Petit électroménager | 72.0 | 147
+SAV_REMB | Téléphonie | 29.2 | 59
+SAV_REMB | Toutes categories | 174.3 | 355
+SAV_REPONSE | Gros électroménager | 126.3 | 147
+SAV_REPONSE | Informatique | 117.3 | 142
+SAV_REPONSE | Maison et décoration | 167.3 | 210
+SAV_REPONSE | Petit électroménager | 308.7 | 396
+SAV_REPONSE | Téléphonie | 127.2 | 153
+SAV_REPONSE | Toutes categories | 846.7 | 1048
+TOTAL | Gros électroménager | 711.0 | 811
+TOTAL | Informatique | 720.0 | 813
+TOTAL | Maison et décoration | 1254.0 | 1459
+TOTAL | Petit électroménager | 2139.0 | 2536
+TOTAL | Téléphonie | 884.0 | 1016
+TOTAL | Toutes categories | 5708.0 | 6635
 
 ===== a10_cube_ventes.sql
 -- A10 (CUBE) — Ventes par categorie x canal x annee (tous les niveaux d'agregation).

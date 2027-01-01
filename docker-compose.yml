@@ -1,8 +1,9 @@
-# NovaDar — plateforme locale (Ubuntu + Docker). Lot 0 : seul Postgres est requis.
-# Les services des lots suivants (airflow, superset, api-score, assistant) seront
-# ajoutés sous profils Docker au fur et à mesure, pour garder `docker compose up`
-# léger et toujours testable. Le LLM n'est PAS un service ici : cloud Groq/NVIDIA
-# par API (clés dans .env) + Ollama de l'hôte en repli (cf. docs/02 §2.1).
+# NovaDar — plateforme locale (Ubuntu + Docker).
+# Défaut (`docker compose up`) : Postgres seul (lot 0, toujours testable).
+# Profil lot8 : API classifieur + application Streamlit (BI + assistant) + Airflow.
+# Le LLM n'est PAS un service : cloud Groq/NVIDIA par API (clés dans .env) +
+# Ollama de l'hôte en repli (cf. docs/02 §2.1). Prérequis API : modèle entraîné
+# (ml/model.pkl, généré par `python ml/entrainer.py` — voir reconstruire.sh).
 services:
   postgres:
     image: pgvector/pgvector:pg16
@@ -21,6 +22,71 @@ services:
       interval: 5s
       timeout: 3s
       retries: 20
+
+  api-score:
+    build:
+      context: .
+      dockerfile: api/Dockerfile
+    container_name: novadar-api
+    profiles: ["lot8"]
+    ports:
+      - "${API_PORT:-8001}:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  assistant:
+    build:
+      context: .
+      dockerfile: assistant/Dockerfile
+    container_name: novadar-app
+    profiles: ["lot8"]
+    ports:
+      - "${APP_PORT:-8501}:8501"
+    environment:
+      NOVADAR_DSN_BI: "host=postgres dbname=${POSTGRES_DB:-novadar} user=bi_lecteur password=bi"
+      NOVADAR_DSN_ASSISTANT: "host=postgres dbname=${POSTGRES_DB:-novadar} user=assistant_lecteur password=assistant"
+      NOVADAR_DSN: "host=postgres dbname=${POSTGRES_DB:-novadar} user=${POSTGRES_USER:-novadar} password=${POSTGRES_PASSWORD:-novadar}"
+      NOVADAR_SOURCES: "/app/data/sources/novadar_donnees"
+      OLLAMA_HOST: "http://host.docker.internal:11434"
+      LLM_ORDER: "${LLM_ORDER:-groq,nvidia,ollama,extractif}"
+      GROQ_API_KEY: "${GROQ_API_KEY:-}"
+      GROQ_MODEL: "${GROQ_MODEL:-llama-3.3-70b-versatile}"
+      NVIDIA_API_KEY: "${NVIDIA_API_KEY:-}"
+      NVIDIA_MODEL: "${NVIDIA_MODEL:-nvidia/nemotron-3.5-super-vl-120b-a12b}"
+      OLLAMA_MODEL: "${OLLAMA_MODEL:-qwen2.5-coder:7b}"
+      OLLAMA_MODEL_LIGHT: "${OLLAMA_MODEL_LIGHT:-phi4-mini}"
+    volumes:
+      - ./data:/app/data:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  airflow:
+    image: apache/airflow:2.10.4-python3.11
+    container_name: novadar-airflow
+    profiles: ["lot8"]
+    command: standalone
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      _PIP_ADDITIONAL_REQUIREMENTS: "dbt-postgres pandas pyarrow psycopg2-binary scikit-learn joblib"
+      NOVADAR_DSN: "host=postgres dbname=${POSTGRES_DB:-novadar} user=${POSTGRES_USER:-novadar} password=${POSTGRES_PASSWORD:-novadar}"
+      NOVADAR_PG_HOST: "postgres"
+      NOVADAR_PG_DB: "${POSTGRES_DB:-novadar}"
+      NOVADAR_PG_USER: "${POSTGRES_USER:-novadar}"
+      NOVADAR_PG_PASSWORD: "${POSTGRES_PASSWORD:-novadar}"
+      NOVADAR_SOURCES: "/opt/projet/data/sources/novadar_donnees"
+      NOVADAR_BRONZE: "/opt/projet/data/bronze"
+    ports:
+      - "${AIRFLOW_PORT:-8080}:8080"
+    volumes:
+      - ./:/opt/projet
+      - ./airflow/dags:/opt/airflow/dags
+    depends_on:
+      postgres:
+        condition: service_healthy
 
 volumes:
   pgdata:

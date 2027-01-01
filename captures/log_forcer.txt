@@ -1,9 +1,10 @@
+FORÇAGE tickets depuis tickets_20260202.csv : nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward
 IGNORÉ (déjà chargé) ventes/ventes_20260202.csv
 IGNORÉ (déjà chargé) retours/retours_20260202.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260202.jsonl
 IGNORÉ (déjà chargé) avis/avis_20260202.jsonl
 IGNORÉ (déjà chargé) nps/nps_20260202.csv
-CHARGÉ tickets/tickets_20260202.csv : 7 lignes [forçage: nouvel outil de support annonce au compte rendu du 21/01/2026 - valide par le Data Steward]
+CHARGÉ tickets/tickets_20260202.csv : 7 lignes [forçage: nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward]
 IGNORÉ (déjà chargé) ventes/ventes_20260203.csv
 IGNORÉ (déjà chargé) retours/retours_20260203.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260203.jsonl
@@ -15,7 +16,7 @@ IGNORÉ (déjà chargé) retours/retours_20260204.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260204.jsonl
 IGNORÉ (déjà chargé) avis/avis_20260204.jsonl
 IGNORÉ (déjà chargé) nps/nps_20260204.csv
-CHARGÉ tickets/tickets_20260204.csv : 1 lignes [forçage: nouvel outil de support annonce au compte rendu du 21/01/2026 - valide par le Data Steward]
+CHARGÉ tickets/tickets_20260204.csv : 1 lignes [forçage: nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward]
 IGNORÉ (déjà chargé) ventes/ventes_20260205.csv
 IGNORÉ (déjà chargé) retours/retours_20260205.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260205.jsonl
@@ -27,25 +28,25 @@ IGNORÉ (déjà chargé) retours/retours_20260206.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260206.jsonl
 IGNORÉ (déjà chargé) avis/avis_20260206.jsonl
 IGNORÉ (déjà chargé) nps/nps_20260206.csv
-CHARGÉ tickets/tickets_20260206.csv : 5 lignes [forçage: nouvel outil de support annonce au compte rendu du 21/01/2026 - valide par le Data Steward]
+CHARGÉ tickets/tickets_20260206.csv : 5 lignes [forçage: nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward]
 IGNORÉ (déjà chargé) ventes/ventes_20260207.csv
 IGNORÉ (déjà chargé) retours/retours_20260207.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260207.jsonl
 IGNORÉ (déjà chargé) avis/avis_20260207.jsonl
 IGNORÉ (déjà chargé) nps/nps_20260207.csv
-CHARGÉ tickets/tickets_20260207.csv : 4 lignes [forçage: nouvel outil de support annonce au compte rendu du 21/01/2026 - valide par le Data Steward]
+CHARGÉ tickets/tickets_20260207.csv : 4 lignes [forçage: nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward]
 IGNORÉ (déjà chargé) ventes/ventes_20260208.csv
 IGNORÉ (déjà chargé) retours/retours_20260208.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260208.jsonl
 IGNORÉ (déjà chargé) avis/avis_20260208.jsonl
 IGNORÉ (déjà chargé) nps/nps_20260208.csv
-CHARGÉ tickets/tickets_20260208.csv : 7 lignes [forçage: nouvel outil de support annonce au compte rendu du 21/01/2026 - valide par le Data Steward]
+CHARGÉ tickets/tickets_20260208.csv : 7 lignes [forçage: nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward]
 IGNORÉ (déjà chargé) ventes/ventes_20260209.csv
 IGNORÉ (déjà chargé) retours/retours_20260209.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260209.jsonl
 IGNORÉ (déjà chargé) avis/avis_20260209.jsonl
 IGNORÉ (déjà chargé) nps/nps_20260209.csv
-CHARGÉ tickets/tickets_20260209.csv : 5 lignes [forçage: nouvel outil de support annonce au compte rendu du 21/01/2026 - valide par le Data Steward]
+CHARGÉ tickets/tickets_20260209.csv : 5 lignes [forçage: nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward]
 IGNORÉ (déjà chargé) ventes/ventes_20260210.csv
 IGNORÉ (déjà chargé) retours/retours_20260210.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260210.jsonl
@@ -57,19 +58,19 @@ IGNORÉ (déjà chargé) retours/retours_20260211.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260211.jsonl
 IGNORÉ (déjà chargé) avis/avis_20260211.jsonl
 IGNORÉ (déjà chargé) nps/nps_20260211.csv
-CHARGÉ tickets/tickets_20260211.csv : 6 lignes [forçage: nouvel outil de support annonce au compte rendu du 21/01/2026 - valide par le Data Steward]
+CHARGÉ tickets/tickets_20260211.csv : 6 lignes [forçage: nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward]
 IGNORÉ (déjà chargé) ventes/ventes_20260212.csv
 IGNORÉ (déjà chargé) retours/retours_20260212.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260212.jsonl
 IGNORÉ (déjà chargé) avis/avis_20260212.jsonl
 IGNORÉ (déjà chargé) nps/nps_20260212.csv
-CHARGÉ tickets/tickets_20260212.csv : 3 lignes [forçage: nouvel outil de support annonce au compte rendu du 21/01/2026 - valide par le Data Steward]
+CHARGÉ tickets/tickets_20260212.csv : 3 lignes [forçage: nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward]
 IGNORÉ (déjà chargé) ventes/ventes_20260213.csv
 IGNORÉ (déjà chargé) retours/retours_20260213.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260213.jsonl
 IGNORÉ (déjà chargé) avis/avis_20260213.jsonl
 IGNORÉ (déjà chargé) nps/nps_20260213.csv
-CHARGÉ tickets/tickets_20260213.csv : 5 lignes [forçage: nouvel outil de support annonce au compte rendu du 21/01/2026 - valide par le Data Steward]
+CHARGÉ tickets/tickets_20260213.csv : 5 lignes [forçage: nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward]
 IGNORÉ (déjà chargé) ventes/ventes_20260214.csv
 IGNORÉ (déjà chargé) retours/retours_20260214.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260214.jsonl
@@ -81,19 +82,19 @@ IGNORÉ (déjà chargé) retours/retours_20260215.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260215.jsonl
 IGNORÉ (déjà chargé) avis/avis_20260215.jsonl
 IGNORÉ (déjà chargé) nps/nps_20260215.csv
-CHARGÉ tickets/tickets_20260215.csv : 6 lignes [forçage: nouvel outil de support annonce au compte rendu du 21/01/2026 - valide par le Data Steward]
+CHARGÉ tickets/tickets_20260215.csv : 6 lignes [forçage: nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward]
 IGNORÉ (déjà chargé) ventes/ventes_20260216.csv
 IGNORÉ (déjà chargé) retours/retours_20260216.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260216.jsonl
 IGNORÉ (déjà chargé) avis/avis_20260216.jsonl
 IGNORÉ (déjà chargé) nps/nps_20260216.csv
-CHARGÉ tickets/tickets_20260216.csv : 4 lignes [forçage: nouvel outil de support annonce au compte rendu du 21/01/2026 - valide par le Data Steward]
+CHARGÉ tickets/tickets_20260216.csv : 4 lignes [forçage: nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward]
 IGNORÉ (déjà chargé) ventes/ventes_20260217.csv
 IGNORÉ (déjà chargé) retours/retours_20260217.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260217.jsonl
 IGNORÉ (déjà chargé) avis/avis_20260217.jsonl
 IGNORÉ (déjà chargé) nps/nps_20260217.csv
-CHARGÉ tickets/tickets_20260217.csv : 3 lignes [forçage: nouvel outil de support annonce au compte rendu du 21/01/2026 - valide par le Data Steward]
+CHARGÉ tickets/tickets_20260217.csv : 3 lignes [forçage: nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward]
 IGNORÉ (déjà chargé) ventes/ventes_20260218.csv
 IGNORÉ (déjà chargé) retours/retours_20260218.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260218.jsonl
@@ -117,7 +118,7 @@ IGNORÉ (déjà chargé) retours/retours_20260221.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260221.jsonl
 IGNORÉ (déjà chargé) avis/avis_20260221.jsonl
 IGNORÉ (déjà chargé) nps/nps_20260221.csv
-CHARGÉ tickets/tickets_20260221.csv : 3 lignes [forçage: nouvel outil de support annonce au compte rendu du 21/01/2026 - valide par le Data Steward]
+CHARGÉ tickets/tickets_20260221.csv : 3 lignes [forçage: nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward]
 IGNORÉ (déjà chargé) ventes/ventes_20260222.csv
 IGNORÉ (déjà chargé) retours/retours_20260222.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260222.jsonl
@@ -141,7 +142,7 @@ IGNORÉ (déjà chargé) retours/retours_20260225.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260225.jsonl
 IGNORÉ (déjà chargé) avis/avis_20260225.jsonl
 IGNORÉ (déjà chargé) nps/nps_20260225.csv
-CHARGÉ tickets/tickets_20260225.csv : 4 lignes [forçage: nouvel outil de support annonce au compte rendu du 21/01/2026 - valide par le Data Steward]
+CHARGÉ tickets/tickets_20260225.csv : 4 lignes [forçage: nouvel outil de support annoncé au compte rendu du 21/01/2026 — validé par le Data Steward]
 IGNORÉ (déjà chargé) ventes/ventes_20260226.csv
 IGNORÉ (déjà chargé) retours/retours_20260226.csv
 IGNORÉ (déjà chargé) livraisons/livraisons_20260226.jsonl

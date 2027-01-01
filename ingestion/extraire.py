@@ -28,11 +28,14 @@ BRONZE = os.environ.get("NOVADAR_BRONZE", "data/bronze")
 DSN = os.environ.get(
     "NOVADAR_DSN", "host=localhost dbname=novadar user=novadar password=novadar"
 )
-VERSION = (
-    subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True)
-    .stdout.strip()
-    or "dev"
-)
+try:
+    VERSION = (
+        subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True)
+        .stdout.strip()
+        or "dev"
+    )
+except Exception:  # git absent/non exécutable (conteneur Airflow) : version dégradée tracée
+    VERSION = os.environ.get("NOVADAR_VERSION", "dev")
 
 SCHEMAS = {
     "ventes": ["id_commande", "num_ligne", "date_commande", "id_client", "canal", "magasin",

@@ -27,14 +27,32 @@ def _charger(ds, **_):
 
 
 def _dbt(cmd):
+    import os
     import subprocess
-    r = subprocess.run(["dbt", *cmd, "--project-dir", "/opt/projet/dwh"],
-                       env={"NOVADAR_SCHEMA_SUFFIX": "_build", "DBT_PROFILES_DIR": "/opt/projet/dwh",
-                            "PATH": "/usr/local/bin:/usr/bin:/bin"},
-                       capture_output=True, text=True)
+    env = {**os.environ, "NOVADAR_SCHEMA_SUFFIX": "_build",
+           "DBT_PROFILES_DIR": "/opt/projet/dwh", "DBT_LOG_PATH": "/tmp/novadar-dbt-logs",
+           "PATH": "/home/airflow/.local/bin:/usr/local/bin:/usr/bin:/bin"}
+    r = subprocess.run(["dbt", *cmd, "--project-dir", "/opt/projet/dwh",
+                        "--target-path", "/tmp/novadar-target"],
+                       env=env, capture_output=True, text=True)
     print(r.stdout[-2000:], r.stderr[-2000:])
     if r.returncode != 0:
         raise RuntimeError(f"dbt {cmd} a échoué")
+
+
+def _scorer(**_):
+    import os
+    import subprocess
+    import sys
+    if not os.path.exists("/opt/projet/ml/model.pkl"):
+        print("ml/model.pkl absent : scoring sauté (lancer ml/entrainer.py)")
+        return
+    r = subprocess.run([sys.executable, "/opt/projet/ml/scorer.py",
+                        "--schema-or", "or_build", "--schema-argent", "argent_build"],
+                       capture_output=True, text=True)
+    print(r.stdout[-1000:], r.stderr[-1000:])
+    if r.returncode != 0:
+        raise RuntimeError("scoring des verbatims échoué")
 
 
 def _publier(ds, run_id, **_):
@@ -55,6 +73,7 @@ with DAG(
 ) as dag:
     charger = PythonOperator(task_id="extraire_controler_preparer", python_callable=_charger)
     dbt_run = PythonOperator(task_id="dbt_run", python_callable=lambda **_: _dbt(["run"]))
+    scorer = PythonOperator(task_id="scoring_verbatims", python_callable=_scorer)
     dbt_test = PythonOperator(task_id="dbt_test", python_callable=lambda **_: _dbt(["test"]))
     publier_t = PythonOperator(task_id="publier", python_callable=_publier)
-    charger >> dbt_run >> dbt_test >> publier_t
+    charger >> dbt_run >> scorer >> dbt_test >> publier_t
