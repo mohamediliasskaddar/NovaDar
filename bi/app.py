@@ -6,6 +6,13 @@ sa fiche (page « Fiches KPI », source v_fiche_kpi). Date de dernière publicat
 affichée en en-tête (v_publication).
 """
 import os
+import sys
+
+# Streamlit ajoute le dossier du script (bi/) au sys.path, pas la racine du projet :
+# sans cet ajout, les imports `assistant.*` échouent en conteneur (ModuleNotFoundError).
+_RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if _RACINE not in sys.path:
+    sys.path.insert(0, _RACINE)
 
 import pandas as pd
 import plotly.express as px
